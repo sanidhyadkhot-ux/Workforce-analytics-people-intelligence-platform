@@ -1,0 +1,650 @@
+requisition_id,department,role_family,location,opened_date,closed_date,applications,screened,interviewed,offers,hires,time_to_hire_days,source_channel
+R00001,Sales,Data,Melbourne,2025-05-12,2025-06-26,171,69,9,11,2,45,Referral
+R00002,Finance,Data,Brisbane,2026-05-15,2026-06-18,173,55,15,6,2,34,LinkedIn
+R00003,Finance,Operations,Sydney,2025-09-09,2025-10-12,104,15,7,4,0,33,Agency
+R00004,Operations,HR,Sydney,2025-07-14,2025-07-24,140,87,17,9,1,10,Seek
+R00005,People & Culture,Finance,Sydney,2026-04-06,2026-05-12,216,16,23,3,2,36,Company Website
+R00006,Marketing,Engineering,Canberra,2025-10-28,2025-12-06,210,20,37,6,2,39,Seek
+R00007,Sales,Data,Adelaide,2026-05-24,2026-07-02,216,29,24,6,0,39,Seek
+R00008,Sales,Support,Adelaide,2025-07-11,2025-08-30,210,92,33,7,3,50,Agency
+R00009,Data & Analytics,Finance,Perth,2025-11-05,2025-12-23,144,94,18,11,0,48,Agency
+R00010,Finance,HR,Melbourne,2024-12-29,2025-02-27,187,45,39,4,1,60,Graduate Program
+R00011,People & Culture,Finance,Canberra,2025-04-16,2025-05-23,194,106,21,5,0,37,Company Website
+R00012,Customer Support,Operations,Brisbane,2025-12-21,2026-01-25,203,116,39,8,1,35,LinkedIn
+R00013,Marketing,Marketing,Melbourne,2026-04-22,2026-05-18,41,114,28,7,0,26,Agency
+R00014,Marketing,Marketing,Canberra,2025-03-10,2025-04-08,158,57,18,7,1,29,Agency
+R00015,Marketing,Operations,Brisbane,2025-10-19,2025-11-11,60,44,5,2,1,23,Seek
+R00016,Customer Support,Sales,Canberra,2025-08-31,2025-10-10,219,36,18,8,1,40,Graduate Program
+R00017,Finance,Finance,Adelaide,2025-09-18,2025-10-28,156,57,40,2,2,40,Seek
+R00018,Customer Support,Finance,Canberra,2025-04-25,2025-06-20,118,86,14,2,0,56,LinkedIn
+R00019,Marketing,Support,Brisbane,2025-10-11,2025-11-23,28,111,37,1,1,43,Agency
+R00020,Finance,Sales,Canberra,2025-10-24,2025-12-02,172,12,43,5,3,39,LinkedIn
+R00021,Technology,Data,Perth,2025-11-28,2025-12-31,59,41,25,5,1,33,Company Website
+R00022,Marketing,Engineering,Melbourne,2025-02-02,2025-03-29,205,76,21,2,1,55,Seek
+R00023,Operations,Operations,Melbourne,2026-02-06,2026-03-21,107,65,7,8,1,43,Company Website
+R00024,People & Culture,Finance,Adelaide,2025-07-11,2025-08-05,58,85,26,4,3,25,LinkedIn
+R00025,People & Culture,Finance,Melbourne,2026-01-11,2026-02-14,164,116,38,9,2,34,Graduate Program
+R00026,Customer Support,Data,Brisbane,2026-03-25,2026-05-05,129,83,41,6,1,41,Referral
+R00027,Customer Support,Support,Melbourne,2025-08-09,2025-09-08,202,14,24,6,1,30,Agency
+R00028,Sales,Sales,Perth,2026-04-18,2026-05-22,250,44,43,6,2,34,Seek
+R00029,Operations,HR,Sydney,2025-03-03,2025-04-27,46,78,8,6,3,55,Agency
+R00030,Marketing,Data,Sydney,2025-01-09,2025-02-13,151,27,12,2,1,35,LinkedIn
+R00031,Technology,Engineering,Canberra,2025-03-20,2025-05-05,176,86,43,3,1,46,Seek
+R00032,People & Culture,Data,Canberra,2025-09-14,2025-10-25,67,105,40,2,1,41,Referral
+R00033,People & Culture,Operations,Melbourne,2025-12-17,2026-01-22,87,27,36,10,0,36,Company Website
+R00034,Sales,Sales,Melbourne,2025-08-30,2025-10-04,241,52,27,2,1,35,Graduate Program
+R00035,Customer Support,Marketing,Melbourne,2025-09-03,2025-09-20,45,61,40,8,1,17,Referral
+R00036,Technology,HR,Sydney,2026-05-28,2026-06-14,135,118,33,9,0,17,Graduate Program
+R00037,Sales,Sales,Canberra,2025-03-02,2025-04-21,85,15,29,10,2,50,Seek
+R00038,Sales,Finance,Sydney,2026-04-25,2026-06-09,267,117,18,8,3,45,Graduate Program
+R00039,Data & Analytics,Sales,Sydney,2025-12-09,2026-01-13,228,107,24,6,1,35,Referral
+R00040,Data & Analytics,Engineering,Canberra,2025-03-07,2025-04-01,273,103,37,5,0,25,LinkedIn
+R00041,Operations,Finance,Adelaide,2026-01-08,2026-02-23,176,65,15,7,1,46,Agency
+R00042,Customer Support,Marketing,Sydney,2025-05-19,2025-06-23,73,113,39,10,2,35,Agency
+R00043,Operations,Data,Adelaide,2025-12-09,2026-01-23,149,101,26,11,2,45,Seek
+R00044,Data & Analytics,Engineering,Sydney,2025-07-06,2025-08-13,159,61,38,2,2,38,Agency
+R00045,Operations,Sales,Adelaide,2024-12-27,2025-01-24,105,55,29,5,2,28,LinkedIn
+R00046,Sales,Engineering,Canberra,2025-10-18,2025-11-30,75,88,39,11,0,43,Referral
+R00047,Data & Analytics,Support,Sydney,2025-10-25,2025-11-13,260,29,43,5,0,19,Referral
+R00048,Data & Analytics,Sales,Perth,2025-09-05,2025-10-28,242,30,19,10,1,53,LinkedIn
+R00049,People & Culture,Engineering,Adelaide,2026-04-16,2026-05-16,216,39,27,1,1,30,LinkedIn
+R00050,Operations,Data,Perth,2025-08-07,2025-10-01,50,42,36,1,1,55,Company Website
+R00051,Operations,Operations,Sydney,2025-10-11,2025-11-15,266,56,22,4,3,35,Graduate Program
+R00052,Sales,HR,Brisbane,2025-08-05,2025-09-15,37,60,5,9,0,41,Agency
+R00053,People & Culture,Data,Perth,2024-12-23,2025-01-28,201,39,37,9,3,36,Agency
+R00054,People & Culture,HR,Melbourne,2025-12-14,2026-01-13,94,98,5,8,2,30,Company Website
+R00055,Technology,Support,Adelaide,2025-11-24,2026-01-09,251,61,25,6,2,46,LinkedIn
+R00056,Customer Support,Support,Melbourne,2025-04-28,2025-06-01,64,47,21,7,2,34,Company Website
+R00057,Sales,HR,Adelaide,2025-08-28,2025-09-30,78,49,33,7,1,33,Referral
+R00058,Sales,Data,Sydney,2025-10-12,2025-11-04,216,10,18,5,1,23,LinkedIn
+R00059,Technology,Engineering,Perth,2025-11-28,2025-12-23,209,105,41,10,1,25,Seek
+R00060,Marketing,Marketing,Sydney,2025-09-28,2025-11-05,212,20,31,10,3,38,Graduate Program
+R00061,Marketing,Engineering,Melbourne,2025-08-14,2025-09-12,59,32,32,7,1,29,Agency
+R00062,Finance,Marketing,Sydney,2025-03-02,2025-04-03,43,94,21,6,1,32,Graduate Program
+R00063,Marketing,Data,Adelaide,2025-01-19,2025-03-16,123,34,12,2,3,56,Graduate Program
+R00064,Finance,Marketing,Perth,2025-08-12,2025-09-11,245,71,4,7,1,30,Company Website
+R00065,Finance,Marketing,Perth,2025-07-18,2025-08-24,72,110,30,2,1,37,Agency
+R00066,Customer Support,Operations,Canberra,2026-02-11,2026-04-10,62,66,23,8,2,58,LinkedIn
+R00067,Customer Support,Marketing,Perth,2025-09-05,2025-10-06,202,56,22,11,3,31,LinkedIn
+R00068,Customer Support,Sales,Perth,2025-08-14,2025-10-01,195,80,10,5,2,48,Referral
+R00069,People & Culture,Finance,Melbourne,2025-07-17,2025-09-09,149,93,10,6,1,54,Seek
+R00070,Customer Support,Engineering,Canberra,2026-02-03,2026-03-08,28,62,4,6,3,33,Company Website
+R00071,Technology,Data,Canberra,2026-01-07,2026-01-26,53,62,36,3,1,19,Graduate Program
+R00072,Marketing,Data,Sydney,2025-06-12,2025-07-04,50,43,10,1,0,22,Graduate Program
+R00073,Customer Support,HR,Melbourne,2025-08-17,2025-09-18,73,72,35,8,1,32,Graduate Program
+R00074,Data & Analytics,Operations,Sydney,2025-10-07,2025-11-18,187,80,18,4,2,42,Graduate Program
+R00075,Sales,HR,Melbourne,2025-09-10,2025-10-24,76,106,20,9,2,44,Agency
+R00076,Finance,Engineering,Sydney,2025-04-25,2025-05-30,90,54,10,9,2,35,Company Website
+R00077,Finance,Sales,Canberra,2025-07-01,2025-08-23,112,81,33,10,2,53,Referral
+R00078,Technology,HR,Melbourne,2026-04-22,2026-05-24,150,26,10,2,1,32,Graduate Program
+R00079,Sales,Engineering,Adelaide,2024-12-17,2025-01-22,239,26,32,6,1,36,Graduate Program
+R00080,Marketing,Data,Brisbane,2026-01-29,2026-03-11,219,80,43,3,1,41,Agency
+R00081,Finance,Marketing,Melbourne,2026-04-12,2026-06-04,148,96,26,6,3,53,Agency
+R00082,Data & Analytics,Data,Canberra,2025-07-22,2025-09-02,172,33,6,6,2,42,Agency
+R00083,Marketing,Finance,Adelaide,2026-03-23,2026-04-27,275,79,15,6,3,35,LinkedIn
+R00084,Customer Support,Engineering,Brisbane,2025-08-05,2025-08-23,182,94,43,8,0,18,Agency
+R00085,Finance,Support,Melbourne,2025-04-26,2025-05-31,148,51,12,9,3,35,Referral
+R00086,Operations,HR,Perth,2025-12-23,2026-01-23,208,34,17,7,1,31,Seek
+R00087,Marketing,HR,Canberra,2025-12-26,2026-01-30,209,46,24,1,1,35,Referral
+R00088,Marketing,Marketing,Canberra,2026-05-17,2026-06-21,160,30,14,2,3,35,Graduate Program
+R00089,Sales,Operations,Perth,2025-11-07,2025-12-10,190,13,17,10,0,33,Company Website
+R00090,Technology,Support,Adelaide,2025-08-03,2025-08-23,266,83,10,10,2,20,Graduate Program
+R00091,Finance,Data,Perth,2026-02-19,2026-03-12,164,19,40,2,1,21,Seek
+R00092,Technology,HR,Sydney,2026-02-07,2026-03-04,71,88,12,3,1,25,Company Website
+R00093,Sales,Sales,Canberra,2026-05-03,2026-07-14,233,12,12,8,0,72,Company Website
+R00094,Data & Analytics,Finance,Melbourne,2025-09-01,2025-10-15,240,48,30,7,1,44,Graduate Program
+R00095,People & Culture,Data,Adelaide,2026-01-13,2026-02-04,133,48,42,10,1,22,Seek
+R00096,People & Culture,Operations,Perth,2026-05-31,2026-08-03,127,102,22,6,3,64,Graduate Program
+R00097,Operations,Data,Brisbane,2025-10-18,2025-11-15,276,58,10,7,3,28,Graduate Program
+R00098,Operations,Finance,Brisbane,2025-02-18,2025-03-01,213,50,35,11,0,11,Graduate Program
+R00099,People & Culture,Operations,Brisbane,2025-07-29,2025-08-10,109,52,17,6,1,12,Referral
+R00100,Finance,Support,Sydney,2025-06-19,2025-07-30,219,21,39,8,1,41,Seek
+R00101,Technology,Engineering,Brisbane,2025-02-09,2025-03-31,50,44,34,10,1,50,Referral
+R00102,Data & Analytics,Support,Brisbane,2025-05-20,2025-06-23,223,32,22,3,1,34,LinkedIn
+R00103,Operations,Engineering,Adelaide,2025-03-30,2025-05-05,256,37,14,2,1,36,LinkedIn
+R00104,Operations,Operations,Sydney,2026-05-15,2026-06-06,239,87,19,5,1,22,LinkedIn
+R00105,Operations,Sales,Brisbane,2025-04-27,2025-06-18,133,51,42,11,2,52,Seek
+R00106,Marketing,Finance,Sydney,2026-02-27,2026-04-05,244,19,15,6,1,37,Graduate Program
+R00107,Customer Support,Support,Adelaide,2025-12-09,2026-01-15,76,43,23,7,0,37,Referral
+R00108,Customer Support,Sales,Brisbane,2026-03-07,2026-04-26,262,60,21,9,1,50,Seek
+R00109,Sales,Data,Canberra,2026-04-27,2026-05-31,208,78,29,2,2,34,Seek
+R00110,Data & Analytics,Support,Canberra,2025-01-04,2025-02-15,78,66,21,5,2,42,Graduate Program
+R00111,Marketing,Sales,Melbourne,2026-01-04,2026-02-18,27,18,5,2,2,45,Company Website
+R00112,Operations,Marketing,Brisbane,2025-11-15,2025-12-15,160,92,13,1,2,30,Agency
+R00113,Technology,Finance,Sydney,2026-05-14,2026-06-17,139,60,26,1,1,34,Referral
+R00114,People & Culture,Finance,Sydney,2026-01-09,2026-02-04,133,105,15,8,2,26,LinkedIn
+R00115,Data & Analytics,Operations,Melbourne,2025-12-31,2026-02-06,247,92,18,8,1,37,Company Website
+R00116,People & Culture,Data,Melbourne,2025-12-15,2026-01-17,95,16,11,3,1,33,Graduate Program
+R00117,Customer Support,Marketing,Melbourne,2026-02-05,2026-03-11,101,68,14,3,3,34,Agency
+R00118,People & Culture,Operations,Canberra,2026-03-04,2026-03-22,79,25,32,10,1,18,Agency
+R00119,Marketing,Marketing,Adelaide,2026-02-05,2026-02-24,260,42,21,10,2,19,Company Website
+R00120,Data & Analytics,Finance,Adelaide,2025-08-04,2025-09-19,259,14,19,4,1,46,Company Website
+R00121,Sales,Marketing,Sydney,2024-12-11,2025-01-30,203,78,39,8,3,50,Agency
+R00122,People & Culture,Data,Adelaide,2025-06-15,2025-07-19,74,32,13,4,1,34,Graduate Program
+R00123,Sales,HR,Brisbane,2025-09-25,2025-11-25,160,113,9,7,1,61,LinkedIn
+R00124,Customer Support,Sales,Brisbane,2025-07-30,2025-08-14,82,28,30,9,0,15,LinkedIn
+R00125,Finance,Data,Canberra,2025-07-10,2025-08-13,94,113,18,8,0,34,Referral
+R00126,Marketing,Operations,Adelaide,2026-04-25,2026-05-24,69,112,12,7,1,29,LinkedIn
+R00127,People & Culture,Support,Adelaide,2025-10-16,2025-11-13,235,79,15,3,1,28,Company Website
+R00128,Data & Analytics,Support,Canberra,2026-03-15,2026-04-25,48,30,26,2,1,41,Company Website
+R00129,Marketing,Support,Adelaide,2025-07-14,2025-08-26,97,15,4,6,1,43,Referral
+R00130,Operations,Marketing,Sydney,2024-12-18,2025-01-31,153,50,27,1,1,44,LinkedIn
+R00131,Data & Analytics,Finance,Sydney,2026-05-03,2026-05-27,269,60,37,8,3,24,Company Website
+R00132,People & Culture,Engineering,Canberra,2026-02-04,2026-03-28,82,27,42,10,1,52,Seek
+R00133,Operations,Data,Brisbane,2025-02-01,2025-03-14,144,51,6,5,2,41,Referral
+R00134,Finance,Engineering,Melbourne,2025-08-12,2025-09-19,52,35,23,11,0,38,Agency
+R00135,Customer Support,HR,Melbourne,2025-01-05,2025-02-22,267,41,30,1,1,48,Company Website
+R00136,People & Culture,Operations,Sydney,2025-01-16,2025-02-03,147,64,12,11,0,18,Seek
+R00137,People & Culture,Finance,Melbourne,2025-06-30,2025-08-04,143,96,34,10,1,35,Referral
+R00138,Sales,Data,Canberra,2026-02-05,2026-03-28,103,110,41,7,2,51,Seek
+R00139,Data & Analytics,Support,Melbourne,2025-04-01,2025-05-16,246,35,6,4,1,45,Graduate Program
+R00140,People & Culture,Finance,Perth,2025-09-18,2025-11-04,242,54,33,3,2,47,Graduate Program
+R00141,Sales,Operations,Canberra,2025-06-09,2025-07-23,195,28,42,1,0,44,Company Website
+R00142,Customer Support,Support,Melbourne,2025-07-09,2025-07-25,172,95,12,7,2,16,Graduate Program
+R00143,Technology,Operations,Perth,2025-09-28,2025-11-11,25,20,44,10,1,44,Graduate Program
+R00144,People & Culture,Marketing,Brisbane,2025-09-02,2025-09-25,271,116,5,7,0,23,Referral
+R00145,Technology,Sales,Canberra,2025-01-17,2025-01-27,118,108,28,1,1,10,Seek
+R00146,Technology,Data,Brisbane,2025-04-12,2025-05-26,117,68,22,5,3,44,Seek
+R00147,Finance,HR,Brisbane,2026-02-11,2026-04-08,271,54,9,11,2,56,Graduate Program
+R00148,Data & Analytics,Marketing,Melbourne,2025-02-14,2025-03-21,172,34,11,2,2,35,LinkedIn
+R00149,Customer Support,Engineering,Melbourne,2024-12-15,2025-02-21,60,60,7,1,0,68,Agency
+R00150,Data & Analytics,Data,Perth,2026-03-04,2026-04-12,195,50,29,11,0,39,Agency
+R00151,Technology,Support,Canberra,2025-12-12,2026-01-03,275,66,28,9,2,22,LinkedIn
+R00152,Data & Analytics,HR,Brisbane,2025-07-14,2025-08-04,108,44,42,11,0,21,Agency
+R00153,Data & Analytics,Data,Perth,2025-12-19,2026-01-27,238,65,10,1,1,39,Referral
+R00154,Data & Analytics,Finance,Canberra,2026-04-29,2026-05-18,120,31,23,7,1,19,Agency
+R00155,Data & Analytics,Operations,Sydney,2026-02-23,2026-03-16,275,28,18,9,0,21,Company Website
+R00156,Sales,Operations,Melbourne,2026-04-20,2026-05-16,231,75,15,11,0,26,LinkedIn
+R00157,Sales,Engineering,Brisbane,2025-04-16,2025-05-24,103,28,33,3,2,38,LinkedIn
+R00158,Data & Analytics,Sales,Perth,2025-10-15,2025-12-09,251,35,16,3,1,55,Graduate Program
+R00159,Marketing,Marketing,Brisbane,2025-12-25,2026-02-11,160,39,37,1,0,48,Seek
+R00160,Customer Support,Data,Canberra,2025-11-29,2026-01-07,192,48,23,3,3,39,Graduate Program
+R00161,Technology,HR,Melbourne,2026-02-07,2026-03-10,169,57,30,5,2,31,Company Website
+R00162,People & Culture,Engineering,Brisbane,2026-01-14,2026-02-18,71,17,8,1,3,35,Agency
+R00163,Marketing,Support,Melbourne,2025-09-30,2025-11-05,114,103,15,11,2,36,Seek
+R00164,Marketing,Finance,Brisbane,2025-09-24,2025-10-26,187,23,33,10,2,32,Seek
+R00165,Customer Support,HR,Adelaide,2025-01-09,2025-01-31,257,109,26,5,2,22,Seek
+R00166,Marketing,Data,Canberra,2025-05-10,2025-06-26,111,34,35,6,2,47,Referral
+R00167,Customer Support,Support,Brisbane,2025-05-16,2025-07-06,168,28,40,11,2,51,Agency
+R00168,Finance,Operations,Melbourne,2026-01-12,2026-02-26,111,43,37,7,1,45,Seek
+R00169,Marketing,Operations,Adelaide,2025-01-13,2025-02-16,265,99,30,2,2,34,LinkedIn
+R00170,Customer Support,Finance,Melbourne,2025-01-29,2025-03-21,168,41,22,10,1,51,LinkedIn
+R00171,People & Culture,Finance,Canberra,2025-05-26,2025-06-18,248,97,19,5,1,23,Company Website
+R00172,Sales,Finance,Canberra,2026-04-05,2026-05-13,174,104,33,7,1,38,Seek
+R00173,Customer Support,Marketing,Perth,2026-04-18,2026-06-12,48,12,17,3,1,55,Referral
+R00174,People & Culture,Engineering,Melbourne,2026-05-31,2026-07-03,253,35,5,3,1,33,Agency
+R00175,Operations,HR,Sydney,2025-05-12,2025-06-12,27,25,7,7,2,31,LinkedIn
+R00176,Data & Analytics,Support,Adelaide,2025-06-13,2025-07-19,268,116,25,3,0,36,Graduate Program
+R00177,People & Culture,Operations,Sydney,2025-08-11,2025-09-12,77,49,40,3,1,32,Referral
+R00178,Operations,Operations,Sydney,2025-12-06,2025-12-20,121,31,38,2,1,14,Graduate Program
+R00179,Customer Support,Marketing,Canberra,2026-02-04,2026-03-15,276,20,13,3,1,39,Seek
+R00180,Technology,Marketing,Brisbane,2026-05-25,2026-06-18,65,119,4,3,1,24,Seek
+R00181,Technology,Operations,Adelaide,2025-08-03,2025-09-10,107,28,9,5,2,38,Agency
+R00182,Data & Analytics,Finance,Brisbane,2026-04-27,2026-06-22,175,41,32,8,1,56,LinkedIn
+R00183,Data & Analytics,HR,Brisbane,2026-03-21,2026-04-28,90,13,32,4,1,38,Company Website
+R00184,Finance,Operations,Brisbane,2026-05-03,2026-07-02,224,116,31,5,1,60,Company Website
+R00185,Sales,Sales,Sydney,2026-01-01,2026-02-09,96,53,24,6,0,39,Graduate Program
+R00186,Operations,Finance,Adelaide,2026-02-22,2026-04-14,139,115,16,1,1,51,Referral
+R00187,Customer Support,Data,Perth,2025-04-24,2025-06-03,167,77,14,7,0,40,Company Website
+R00188,Sales,Sales,Adelaide,2026-01-23,2026-02-18,179,107,16,2,1,26,LinkedIn
+R00189,Marketing,Support,Sydney,2025-07-03,2025-08-04,200,55,44,6,0,32,Company Website
+R00190,Marketing,HR,Melbourne,2026-04-06,2026-05-12,71,72,25,3,1,36,LinkedIn
+R00191,Customer Support,HR,Canberra,2026-04-06,2026-04-30,83,47,12,10,2,24,Seek
+R00192,Customer Support,Operations,Adelaide,2025-12-18,2026-01-19,147,70,7,5,2,32,Company Website
+R00193,Sales,Engineering,Canberra,2025-06-19,2025-07-20,130,65,21,11,3,31,Agency
+R00194,Finance,Support,Melbourne,2026-01-27,2026-03-28,187,71,26,8,2,60,Company Website
+R00195,Technology,Sales,Brisbane,2025-02-07,2025-03-10,206,92,25,4,2,31,LinkedIn
+R00196,Sales,Support,Melbourne,2025-09-10,2025-11-04,31,81,44,1,3,55,Graduate Program
+R00197,Data & Analytics,Sales,Melbourne,2025-04-06,2025-05-20,100,105,13,11,1,44,Company Website
+R00198,People & Culture,Data,Canberra,2025-09-22,2025-11-19,67,77,39,5,0,58,LinkedIn
+R00199,Sales,Marketing,Brisbane,2026-05-17,2026-07-12,189,16,43,3,0,56,Agency
+R00200,Sales,HR,Canberra,2026-05-17,2026-07-21,163,30,12,11,3,65,Graduate Program
+R00201,People & Culture,Sales,Canberra,2025-02-10,2025-03-04,104,12,19,8,1,22,Seek
+R00202,People & Culture,Finance,Sydney,2026-05-27,2026-06-30,36,112,4,2,1,34,LinkedIn
+R00203,Finance,Operations,Melbourne,2025-03-20,2025-04-26,111,92,24,2,2,37,LinkedIn
+R00204,Technology,Sales,Canberra,2025-04-10,2025-05-22,86,104,35,4,2,42,Referral
+R00205,Sales,Marketing,Brisbane,2025-03-17,2025-03-27,252,33,30,5,1,10,Agency
+R00206,Marketing,Data,Perth,2025-12-17,2026-01-09,278,67,9,4,1,23,Company Website
+R00207,People & Culture,HR,Melbourne,2025-05-22,2025-06-27,72,107,19,2,0,36,Company Website
+R00208,Data & Analytics,Operations,Brisbane,2025-10-09,2025-11-10,146,40,9,4,1,32,Company Website
+R00209,Finance,Marketing,Melbourne,2025-10-16,2025-12-02,129,109,39,6,2,47,Seek
+R00210,Sales,Operations,Brisbane,2025-12-09,2026-01-27,192,114,8,6,1,49,Agency
+R00211,Technology,Support,Perth,2025-02-21,2025-03-03,192,66,14,8,3,10,Graduate Program
+R00212,Technology,Data,Perth,2024-12-10,2025-01-28,147,37,28,2,2,49,Referral
+R00213,Marketing,Data,Melbourne,2026-01-27,2026-03-23,59,50,16,7,2,55,Agency
+R00214,People & Culture,Operations,Perth,2025-12-27,2026-01-28,205,34,24,1,1,32,Graduate Program
+R00215,Sales,Support,Canberra,2025-11-15,2025-12-26,114,26,20,3,1,41,Agency
+R00216,Marketing,Support,Canberra,2025-06-02,2025-07-12,174,42,10,1,1,40,Seek
+R00217,Technology,Operations,Brisbane,2026-02-03,2026-03-31,239,75,24,8,0,56,Agency
+R00218,Customer Support,Finance,Melbourne,2026-04-09,2026-05-17,52,95,31,1,2,38,LinkedIn
+R00219,Sales,Finance,Perth,2025-09-03,2025-09-28,173,68,42,8,1,25,Referral
+R00220,People & Culture,Data,Sydney,2025-08-30,2025-10-08,89,83,17,2,0,39,Referral
+R00221,Operations,Finance,Adelaide,2025-08-13,2025-10-10,158,15,31,6,0,58,LinkedIn
+R00222,Operations,Finance,Brisbane,2025-02-13,2025-03-30,110,14,37,11,1,45,Graduate Program
+R00223,Sales,HR,Sydney,2026-04-28,2026-05-12,236,64,41,8,1,14,Agency
+R00224,Customer Support,Engineering,Perth,2025-11-03,2025-12-09,32,28,19,10,1,36,Agency
+R00225,Marketing,Sales,Perth,2025-07-07,2025-08-31,110,107,24,5,2,55,Company Website
+R00226,People & Culture,Engineering,Brisbane,2025-10-22,2025-11-18,233,58,27,2,1,27,Company Website
+R00227,Technology,HR,Sydney,2025-01-21,2025-03-09,182,90,23,8,1,47,Referral
+R00228,Operations,Finance,Sydney,2025-03-04,2025-03-21,134,109,6,4,1,17,Company Website
+R00229,Technology,Data,Perth,2026-05-21,2026-06-11,262,53,5,3,2,21,Company Website
+R00230,Finance,Support,Canberra,2026-02-06,2026-03-07,133,34,19,11,1,29,Seek
+R00231,Customer Support,Support,Adelaide,2025-08-06,2025-08-24,142,89,26,4,1,18,Referral
+R00232,Finance,HR,Canberra,2025-03-10,2025-04-16,175,78,22,3,0,37,Referral
+R00233,Marketing,Data,Canberra,2026-04-23,2026-06-08,108,22,19,9,3,46,Agency
+R00234,People & Culture,Data,Canberra,2025-08-28,2025-11-14,146,93,40,4,1,78,Company Website
+R00235,Finance,Operations,Canberra,2026-03-27,2026-05-25,82,76,39,6,0,59,Seek
+R00236,People & Culture,Operations,Adelaide,2025-03-22,2025-05-06,246,30,6,5,1,45,LinkedIn
+R00237,Data & Analytics,Operations,Sydney,2025-03-06,2025-04-11,199,94,23,6,1,36,Company Website
+R00238,People & Culture,Data,Canberra,2025-05-22,2025-07-11,173,98,36,3,2,50,Seek
+R00239,Technology,Data,Canberra,2025-01-16,2025-02-16,56,73,29,5,1,31,Seek
+R00240,Marketing,Operations,Brisbane,2025-10-23,2025-12-12,84,86,23,2,0,50,Graduate Program
+R00241,Operations,Finance,Canberra,2025-05-27,2025-06-24,177,77,15,7,3,28,LinkedIn
+R00242,Finance,Support,Perth,2025-12-03,2026-01-10,251,30,23,3,0,38,Seek
+R00243,Operations,Sales,Melbourne,2024-12-18,2025-02-05,268,37,25,3,1,49,Agency
+R00244,Data & Analytics,HR,Melbourne,2025-03-02,2025-03-25,168,24,21,5,3,23,Graduate Program
+R00245,People & Culture,Data,Melbourne,2025-03-04,2025-04-06,76,20,27,3,1,33,Referral
+R00246,Technology,HR,Melbourne,2025-04-07,2025-04-29,207,18,38,4,0,22,Seek
+R00247,People & Culture,Marketing,Sydney,2024-12-17,2025-01-06,30,82,32,4,1,20,LinkedIn
+R00248,Operations,Finance,Brisbane,2025-08-07,2025-09-23,52,54,4,2,2,47,Company Website
+R00249,Technology,Marketing,Canberra,2025-10-24,2025-11-20,190,96,25,2,2,27,Company Website
+R00250,Data & Analytics,Engineering,Perth,2026-05-09,2026-06-29,109,23,15,7,1,51,Agency
+R00251,Customer Support,Support,Melbourne,2025-12-05,2026-01-18,234,47,44,10,1,44,Referral
+R00252,Technology,Finance,Sydney,2025-12-18,2026-02-07,110,14,12,7,3,51,Referral
+R00253,Technology,Finance,Perth,2025-06-21,2025-07-16,228,76,8,11,3,25,Company Website
+R00254,Technology,Finance,Canberra,2025-12-08,2025-12-26,229,17,24,10,2,18,Referral
+R00255,Sales,Engineering,Adelaide,2025-07-01,2025-08-24,25,52,31,1,1,54,Referral
+R00256,Technology,Engineering,Melbourne,2025-02-10,2025-03-30,109,21,15,5,2,48,Referral
+R00257,Finance,HR,Melbourne,2026-05-25,2026-07-19,253,63,11,8,2,55,Graduate Program
+R00258,Marketing,Engineering,Sydney,2026-03-20,2026-04-20,93,78,34,8,0,31,Agency
+R00259,People & Culture,HR,Melbourne,2026-01-31,2026-03-10,245,66,12,4,3,38,Referral
+R00260,Data & Analytics,HR,Brisbane,2025-02-21,2025-03-03,169,58,25,5,3,10,Agency
+R00261,Finance,Operations,Canberra,2026-03-28,2026-05-06,200,98,12,4,1,39,Referral
+R00262,Marketing,Sales,Sydney,2025-11-08,2025-12-01,89,69,11,11,0,23,Agency
+R00263,People & Culture,Data,Brisbane,2025-11-12,2025-12-07,86,48,16,5,1,25,Seek
+R00264,Data & Analytics,Sales,Brisbane,2026-04-10,2026-05-13,261,84,43,10,3,33,Seek
+R00265,People & Culture,Support,Brisbane,2025-01-13,2025-03-05,54,101,23,5,1,51,LinkedIn
+R00266,Sales,Engineering,Perth,2025-09-12,2025-10-13,63,113,43,7,0,31,Company Website
+R00267,Technology,Marketing,Adelaide,2025-12-30,2026-02-03,120,32,43,2,1,35,Agency
+R00268,Technology,Engineering,Brisbane,2026-04-05,2026-04-24,88,12,21,9,1,19,Company Website
+R00269,Finance,Support,Brisbane,2025-12-13,2026-01-07,144,97,38,10,2,25,Seek
+R00270,Data & Analytics,Finance,Brisbane,2025-06-08,2025-07-24,256,108,42,11,1,46,LinkedIn
+R00271,Technology,Sales,Melbourne,2025-07-02,2025-08-10,231,46,38,3,2,39,Company Website
+R00272,Sales,Data,Adelaide,2025-11-08,2025-12-08,159,84,38,7,2,30,Company Website
+R00273,People & Culture,Sales,Brisbane,2025-11-06,2025-12-13,153,72,25,10,1,37,Seek
+R00274,Finance,Marketing,Melbourne,2025-05-29,2025-07-27,163,33,11,9,1,59,Agency
+R00275,Marketing,Engineering,Sydney,2025-12-25,2026-01-21,38,14,20,2,1,27,LinkedIn
+R00276,Data & Analytics,Sales,Melbourne,2026-01-21,2026-02-19,60,60,35,8,0,29,Seek
+R00277,Technology,Engineering,Brisbane,2025-08-10,2025-09-29,113,22,30,5,1,50,Company Website
+R00278,Operations,Data,Brisbane,2025-09-17,2025-10-14,243,43,43,5,2,27,Agency
+R00279,Sales,Operations,Perth,2024-12-09,2025-01-08,137,65,29,11,1,30,Company Website
+R00280,Technology,Sales,Sydney,2025-09-10,2025-10-21,38,101,43,3,0,41,Seek
+R00281,Marketing,Engineering,Brisbane,2025-07-17,2025-09-07,255,88,10,2,3,52,Referral
+R00282,Finance,HR,Adelaide,2025-07-08,2025-07-23,240,61,33,11,0,15,Graduate Program
+R00283,Technology,Engineering,Melbourne,2026-05-11,2026-06-23,133,42,13,7,1,43,Graduate Program
+R00284,Data & Analytics,Marketing,Adelaide,2024-12-11,2025-02-14,68,94,25,2,2,65,Company Website
+R00285,Customer Support,Sales,Sydney,2026-05-29,2026-06-26,218,72,4,2,2,28,Agency
+R00286,Data & Analytics,Support,Canberra,2025-02-15,2025-03-20,81,81,12,2,1,33,Agency
+R00287,Marketing,Data,Brisbane,2025-12-12,2026-01-09,184,115,5,6,1,28,LinkedIn
+R00288,Technology,Marketing,Brisbane,2025-10-28,2025-12-16,215,96,9,9,1,49,Company Website
+R00289,Customer Support,Data,Sydney,2025-10-10,2025-11-16,154,27,31,7,3,37,Seek
+R00290,Sales,Data,Canberra,2026-04-06,2026-05-29,217,72,37,7,2,53,LinkedIn
+R00291,Marketing,Support,Canberra,2025-05-07,2025-06-06,133,26,36,2,2,30,LinkedIn
+R00292,Marketing,Marketing,Canberra,2026-05-16,2026-07-13,106,49,43,11,1,58,Seek
+R00293,Sales,HR,Brisbane,2024-12-19,2025-02-12,185,24,25,6,2,55,LinkedIn
+R00294,Customer Support,Engineering,Adelaide,2025-07-03,2025-08-08,135,50,22,8,3,36,Referral
+R00295,Technology,Operations,Adelaide,2025-05-26,2025-06-17,237,85,13,7,1,22,LinkedIn
+R00296,Sales,Engineering,Adelaide,2025-01-30,2025-04-01,68,43,12,1,0,61,Agency
+R00297,Marketing,Data,Adelaide,2025-02-25,2025-04-12,263,98,25,5,2,46,Seek
+R00298,Marketing,Support,Brisbane,2025-01-05,2025-01-30,239,96,18,1,2,25,LinkedIn
+R00299,People & Culture,Support,Adelaide,2025-11-25,2025-12-27,172,37,40,2,3,32,Seek
+R00300,People & Culture,Operations,Perth,2025-05-07,2025-05-22,111,32,34,5,1,15,Referral
+R00301,Technology,Marketing,Adelaide,2025-07-17,2025-07-30,277,80,35,7,2,13,Graduate Program
+R00302,Sales,HR,Adelaide,2025-11-02,2025-12-07,103,118,41,4,2,35,Company Website
+R00303,Marketing,Operations,Perth,2024-12-21,2025-01-28,121,16,13,5,2,38,Referral
+R00304,Customer Support,Sales,Adelaide,2025-10-05,2025-11-24,235,106,26,9,2,50,Referral
+R00305,Technology,Engineering,Adelaide,2026-04-17,2026-05-05,200,26,19,8,3,18,Seek
+R00306,Technology,Support,Sydney,2025-08-17,2025-10-03,214,12,40,5,0,47,LinkedIn
+R00307,Marketing,HR,Perth,2025-12-16,2026-02-13,195,97,11,8,2,59,LinkedIn
+R00308,Customer Support,Support,Perth,2026-02-15,2026-04-02,101,36,33,7,1,46,Graduate Program
+R00309,Technology,Engineering,Adelaide,2025-01-21,2025-03-08,239,118,29,5,3,46,Company Website
+R00310,Marketing,Marketing,Melbourne,2025-12-12,2026-02-02,188,50,18,2,1,52,LinkedIn
+R00311,Data & Analytics,Finance,Sydney,2025-01-01,2025-02-13,228,38,40,9,3,43,Referral
+R00312,People & Culture,Data,Perth,2025-03-12,2025-04-26,162,14,34,9,2,45,LinkedIn
+R00313,Data & Analytics,Engineering,Canberra,2025-09-19,2025-10-30,135,49,5,11,1,41,Agency
+R00314,Data & Analytics,Data,Brisbane,2026-04-03,2026-04-27,244,28,40,10,3,24,Seek
+R00315,Technology,Marketing,Adelaide,2025-09-02,2025-09-12,267,103,26,1,0,10,Referral
+R00316,Technology,Support,Melbourne,2025-08-30,2025-09-30,231,49,4,10,3,31,LinkedIn
+R00317,Operations,Support,Sydney,2026-02-06,2026-03-19,111,60,15,10,1,41,Agency
+R00318,Sales,Finance,Perth,2025-11-25,2025-12-24,88,12,26,3,2,29,Company Website
+R00319,People & Culture,Engineering,Sydney,2025-07-18,2025-09-25,132,73,23,11,2,69,Graduate Program
+R00320,Operations,Finance,Canberra,2026-05-28,2026-06-26,194,24,6,5,1,29,Agency
+R00321,Operations,Support,Melbourne,2026-02-07,2026-03-07,155,108,12,4,2,28,LinkedIn
+R00322,Finance,Engineering,Brisbane,2025-09-16,2025-10-26,109,71,15,8,2,40,Agency
+R00323,Data & Analytics,Support,Sydney,2025-09-03,2025-09-21,270,27,16,8,1,18,LinkedIn
+R00324,Operations,Finance,Brisbane,2025-08-15,2025-09-23,235,101,5,11,2,39,LinkedIn
+R00325,Operations,Operations,Melbourne,2025-11-22,2026-01-01,122,40,40,3,2,40,Agency
+R00326,Technology,Finance,Canberra,2025-12-22,2026-02-04,71,33,19,3,3,44,Company Website
+R00327,Sales,HR,Adelaide,2026-02-04,2026-03-14,216,61,44,11,1,38,Agency
+R00328,Marketing,Finance,Sydney,2025-05-11,2025-06-16,146,53,8,3,2,36,Seek
+R00329,Marketing,Finance,Melbourne,2025-08-06,2025-09-10,110,111,32,5,1,35,Graduate Program
+R00330,Operations,Marketing,Brisbane,2025-10-07,2025-11-08,98,66,42,10,0,32,Referral
+R00331,Technology,Operations,Sydney,2025-06-09,2025-07-24,60,13,13,6,3,45,Company Website
+R00332,Customer Support,Support,Melbourne,2026-04-27,2026-06-20,147,97,41,5,1,54,Referral
+R00333,Sales,Data,Brisbane,2025-05-01,2025-05-23,68,30,21,8,2,22,LinkedIn
+R00334,Sales,Sales,Canberra,2025-02-15,2025-03-07,146,27,27,6,2,20,Seek
+R00335,Finance,Support,Sydney,2025-09-23,2025-10-18,75,68,23,9,2,25,Agency
+R00336,People & Culture,HR,Adelaide,2025-04-30,2025-06-19,225,87,13,10,2,50,LinkedIn
+R00337,People & Culture,Engineering,Canberra,2025-08-06,2025-09-20,187,74,30,8,2,45,Referral
+R00338,Marketing,Operations,Brisbane,2025-10-21,2025-12-04,190,93,30,3,3,44,Agency
+R00339,Data & Analytics,Support,Canberra,2025-11-17,2026-01-01,32,28,7,9,1,45,Graduate Program
+R00340,Customer Support,Finance,Perth,2025-04-28,2025-05-08,32,118,8,6,1,10,LinkedIn
+R00341,Data & Analytics,Marketing,Perth,2025-08-01,2025-08-30,96,30,12,7,1,29,Seek
+R00342,Technology,Support,Brisbane,2025-01-02,2025-02-21,125,33,24,2,3,50,Seek
+R00343,People & Culture,Operations,Sydney,2026-04-28,2026-07-08,256,35,21,7,1,71,Agency
+R00344,Sales,Finance,Perth,2025-01-30,2025-03-17,76,28,18,6,1,46,Agency
+R00345,Marketing,Marketing,Sydney,2025-10-30,2025-12-18,247,35,35,5,0,49,Graduate Program
+R00346,People & Culture,Finance,Canberra,2026-03-16,2026-04-23,279,112,26,9,1,38,Company Website
+R00347,Technology,Sales,Adelaide,2026-02-25,2026-03-28,159,107,7,7,1,31,LinkedIn
+R00348,People & Culture,Sales,Canberra,2025-05-04,2025-06-13,263,110,43,2,1,40,Graduate Program
+R00349,Operations,Finance,Perth,2026-03-01,2026-04-02,177,48,37,9,3,32,LinkedIn
+R00350,Operations,Operations,Sydney,2026-05-28,2026-07-09,179,13,22,8,1,42,Graduate Program
+R00351,Customer Support,Finance,Brisbane,2025-10-03,2025-11-22,164,89,14,11,1,50,Seek
+R00352,Operations,Operations,Canberra,2026-03-11,2026-04-28,86,116,42,4,0,48,Referral
+R00353,Finance,Finance,Canberra,2025-04-04,2025-06-25,43,64,7,3,2,82,Seek
+R00354,Finance,Sales,Sydney,2026-05-31,2026-06-11,134,39,7,11,2,11,Agency
+R00355,People & Culture,Data,Canberra,2026-04-16,2026-05-21,248,37,40,11,0,35,Agency
+R00356,Marketing,Engineering,Adelaide,2025-02-16,2025-03-22,110,75,34,5,2,34,Seek
+R00357,Marketing,Support,Canberra,2025-05-02,2025-06-12,126,17,36,10,3,41,Agency
+R00358,Technology,Marketing,Sydney,2025-07-25,2025-08-26,111,117,33,5,2,32,Seek
+R00359,Data & Analytics,Sales,Canberra,2025-09-24,2025-11-14,103,88,24,11,2,51,Seek
+R00360,Finance,Engineering,Sydney,2025-06-02,2025-07-04,203,111,11,3,2,32,Referral
+R00361,Technology,Operations,Melbourne,2025-06-03,2025-07-19,144,73,42,8,2,46,Graduate Program
+R00362,Operations,Data,Adelaide,2026-01-14,2026-03-01,43,74,34,2,0,46,Referral
+R00363,Finance,Support,Melbourne,2025-09-15,2025-10-05,63,58,6,10,0,20,Graduate Program
+R00364,Customer Support,Finance,Perth,2025-11-03,2025-12-22,57,40,25,4,2,49,Graduate Program
+R00365,Sales,Finance,Sydney,2026-02-26,2026-03-30,264,23,44,8,3,32,Agency
+R00366,Operations,Data,Canberra,2025-11-06,2025-12-12,69,100,13,2,3,36,Company Website
+R00367,Data & Analytics,Support,Melbourne,2025-01-23,2025-02-14,84,51,43,7,2,22,Agency
+R00368,Data & Analytics,Engineering,Perth,2025-08-29,2025-09-25,215,72,29,6,3,27,LinkedIn
+R00369,Data & Analytics,Operations,Brisbane,2025-01-25,2025-02-25,249,77,31,5,2,31,Company Website
+R00370,Operations,Engineering,Adelaide,2026-02-07,2026-03-12,264,94,19,4,1,33,LinkedIn
+R00371,Technology,Data,Canberra,2026-02-08,2026-03-12,58,35,36,10,2,32,Referral
+R00372,Customer Support,Support,Canberra,2025-07-13,2025-08-27,36,40,44,7,0,45,Seek
+R00373,People & Culture,Marketing,Melbourne,2026-03-14,2026-04-13,193,113,29,11,3,30,Seek
+R00374,Technology,Support,Canberra,2025-11-30,2025-12-30,199,81,5,9,0,30,Referral
+R00375,People & Culture,Data,Brisbane,2025-12-17,2026-01-17,261,81,27,3,1,31,Company Website
+R00376,Finance,Marketing,Canberra,2026-01-10,2026-02-15,79,76,14,9,1,36,Company Website
+R00377,Sales,Finance,Canberra,2024-12-15,2025-02-17,190,111,9,8,2,64,Company Website
+R00378,Operations,Support,Brisbane,2025-02-14,2025-03-19,153,95,12,8,1,33,Seek
+R00379,Data & Analytics,HR,Perth,2026-04-20,2026-05-17,80,40,36,3,2,27,Seek
+R00380,Operations,Operations,Sydney,2025-02-16,2025-03-20,128,37,4,9,1,32,Company Website
+R00381,Data & Analytics,Support,Canberra,2025-01-09,2025-02-24,30,79,6,3,1,46,Agency
+R00382,Data & Analytics,Finance,Perth,2025-01-29,2025-03-16,260,10,44,9,3,46,LinkedIn
+R00383,Marketing,Engineering,Adelaide,2026-06-01,2026-07-09,142,104,40,11,0,38,Referral
+R00384,Sales,Engineering,Perth,2025-04-25,2025-05-28,118,42,25,8,1,33,Seek
+R00385,Operations,HR,Canberra,2026-01-31,2026-03-17,29,92,44,7,0,45,LinkedIn
+R00386,Finance,Sales,Perth,2025-04-28,2025-06-12,210,20,39,9,0,45,Seek
+R00387,Data & Analytics,Operations,Perth,2026-03-01,2026-04-02,160,53,22,7,3,32,Referral
+R00388,Technology,Finance,Perth,2025-04-24,2025-05-16,32,55,39,4,1,22,Graduate Program
+R00389,Operations,Marketing,Canberra,2026-01-30,2026-02-26,260,102,31,3,1,27,Agency
+R00390,Technology,Sales,Adelaide,2026-01-22,2026-02-08,225,113,8,9,2,17,Graduate Program
+R00391,Operations,HR,Perth,2025-04-01,2025-05-22,260,60,16,10,0,51,Company Website
+R00392,Marketing,Support,Canberra,2025-04-02,2025-05-09,29,56,37,8,2,37,Agency
+R00393,Marketing,Engineering,Brisbane,2025-09-26,2025-10-18,113,118,31,7,3,22,LinkedIn
+R00394,Marketing,Finance,Melbourne,2025-01-14,2025-03-03,159,62,13,7,1,48,Agency
+R00395,People & Culture,HR,Canberra,2025-12-21,2026-01-07,83,31,12,4,2,17,Seek
+R00396,People & Culture,Finance,Canberra,2025-12-16,2026-02-11,180,55,8,1,1,57,LinkedIn
+R00397,Marketing,Engineering,Perth,2024-12-24,2025-01-03,124,54,14,5,0,10,Agency
+R00398,Data & Analytics,Support,Melbourne,2025-08-01,2025-09-04,116,48,39,10,2,34,LinkedIn
+R00399,Technology,Finance,Canberra,2025-07-13,2025-08-17,141,71,28,8,1,35,Referral
+R00400,Data & Analytics,Finance,Perth,2025-05-13,2025-07-01,27,62,22,6,3,49,Seek
+R00401,Customer Support,Engineering,Adelaide,2025-02-21,2025-04-05,120,91,42,11,2,43,Seek
+R00402,Sales,Operations,Adelaide,2025-12-19,2026-01-25,139,75,22,11,2,37,Company Website
+R00403,People & Culture,Marketing,Perth,2025-01-18,2025-01-28,154,71,17,9,1,10,Seek
+R00404,Customer Support,Finance,Brisbane,2025-07-24,2025-08-27,162,108,36,6,1,34,Graduate Program
+R00405,Operations,Sales,Perth,2025-05-24,2025-07-01,150,119,36,9,2,38,Referral
+R00406,Sales,Engineering,Melbourne,2026-03-02,2026-04-05,262,108,43,6,1,34,LinkedIn
+R00407,Sales,Finance,Canberra,2026-03-08,2026-03-26,69,111,22,8,1,18,LinkedIn
+R00408,Technology,Sales,Perth,2025-08-02,2025-08-28,79,18,16,10,1,26,Seek
+R00409,Marketing,Sales,Canberra,2025-10-03,2025-10-27,187,73,34,2,2,24,Graduate Program
+R00410,Operations,Finance,Melbourne,2025-08-03,2025-08-29,41,99,20,8,1,26,Agency
+R00411,Finance,Finance,Sydney,2025-06-02,2025-06-12,255,96,38,6,2,10,Graduate Program
+R00412,Operations,Sales,Canberra,2025-10-13,2025-11-20,207,105,40,6,1,38,Agency
+R00413,Customer Support,Operations,Melbourne,2025-03-17,2025-04-04,154,69,28,10,1,18,LinkedIn
+R00414,Operations,Marketing,Canberra,2025-01-15,2025-02-07,165,42,17,8,1,23,Company Website
+R00415,Operations,Engineering,Perth,2025-07-22,2025-08-18,73,89,32,4,3,27,Seek
+R00416,Marketing,HR,Brisbane,2026-01-17,2026-02-11,242,50,28,4,1,25,Company Website
+R00417,Data & Analytics,Marketing,Canberra,2025-11-25,2025-12-13,221,47,15,5,2,18,Seek
+R00418,Technology,Data,Canberra,2024-12-15,2025-02-22,136,38,33,8,1,69,LinkedIn
+R00419,Marketing,Data,Sydney,2025-01-19,2025-02-28,104,35,30,7,1,40,Graduate Program
+R00420,Technology,Support,Sydney,2026-03-06,2026-04-06,265,13,25,8,3,31,LinkedIn
+R00421,Technology,Marketing,Perth,2026-03-20,2026-05-02,273,117,7,7,1,43,Agency
+R00422,Finance,Operations,Canberra,2025-11-11,2025-11-26,269,41,6,4,2,15,LinkedIn
+R00423,People & Culture,Data,Canberra,2024-12-18,2025-01-31,236,62,27,9,1,44,Seek
+R00424,Marketing,Support,Melbourne,2025-11-20,2025-12-30,91,37,40,3,2,40,Agency
+R00425,People & Culture,Engineering,Melbourne,2025-09-16,2025-10-25,186,18,21,11,1,39,Company Website
+R00426,Operations,Marketing,Brisbane,2025-07-28,2025-09-11,99,41,24,7,1,45,Company Website
+R00427,Customer Support,Operations,Perth,2025-05-15,2025-07-06,36,62,23,10,2,52,LinkedIn
+R00428,Operations,HR,Perth,2025-12-21,2026-01-31,92,19,37,9,1,41,Seek
+R00429,Sales,Engineering,Canberra,2026-05-28,2026-07-14,90,24,4,5,2,47,Agency
+R00430,Sales,Engineering,Melbourne,2026-02-02,2026-03-13,157,40,35,9,3,39,Graduate Program
+R00431,Sales,Sales,Canberra,2025-06-29,2025-08-06,41,84,8,5,2,38,LinkedIn
+R00432,Data & Analytics,Data,Sydney,2026-05-11,2026-06-19,218,28,40,2,1,39,Graduate Program
+R00433,Marketing,HR,Melbourne,2026-03-05,2026-04-17,35,36,11,11,3,43,Seek
+R00434,Technology,Sales,Melbourne,2025-05-11,2025-05-31,63,83,29,10,2,20,Seek
+R00435,Data & Analytics,Operations,Melbourne,2026-05-01,2026-05-29,54,10,15,3,2,28,LinkedIn
+R00436,Technology,Finance,Adelaide,2025-01-29,2025-02-25,209,81,16,9,0,27,Agency
+R00437,Finance,Operations,Adelaide,2024-12-26,2025-02-01,88,47,13,5,1,37,Graduate Program
+R00438,Operations,Sales,Canberra,2025-08-26,2025-10-18,255,21,38,2,1,53,Company Website
+R00439,Marketing,HR,Perth,2025-08-10,2025-09-25,199,84,5,10,1,46,Agency
+R00440,Finance,Sales,Melbourne,2025-10-08,2025-11-10,36,92,14,11,1,33,Referral
+R00441,Marketing,HR,Canberra,2024-12-11,2025-01-31,269,90,37,2,3,51,Company Website
+R00442,Data & Analytics,Sales,Brisbane,2025-03-23,2025-05-10,80,92,22,9,0,48,Agency
+R00443,Marketing,Operations,Sydney,2025-08-24,2025-09-08,102,106,38,11,2,15,Referral
+R00444,Sales,Finance,Canberra,2025-02-17,2025-03-24,221,11,36,7,2,35,Company Website
+R00445,Marketing,Finance,Perth,2025-03-27,2025-05-15,158,42,42,11,0,49,LinkedIn
+R00446,Technology,Sales,Melbourne,2025-08-21,2025-10-03,103,19,29,8,2,43,Referral
+R00447,Marketing,Engineering,Canberra,2025-04-19,2025-06-04,109,60,34,6,0,46,Graduate Program
+R00448,Operations,HR,Perth,2025-04-23,2025-05-29,54,42,29,6,1,36,Seek
+R00449,Data & Analytics,Sales,Brisbane,2026-04-18,2026-04-28,270,75,9,7,1,10,Agency
+R00450,Customer Support,Support,Melbourne,2026-05-08,2026-06-09,25,107,6,6,0,32,LinkedIn
+R00451,Sales,Finance,Brisbane,2025-09-11,2025-10-18,210,119,12,3,1,37,LinkedIn
+R00452,People & Culture,HR,Melbourne,2026-03-12,2026-04-02,279,36,42,7,1,21,Company Website
+R00453,People & Culture,Engineering,Melbourne,2025-03-27,2025-05-10,243,72,12,7,2,44,Referral
+R00454,Data & Analytics,Engineering,Canberra,2025-12-18,2026-01-15,200,91,38,7,1,28,Agency
+R00455,Technology,Operations,Canberra,2026-05-08,2026-05-29,175,18,30,11,1,21,Company Website
+R00456,Marketing,HR,Canberra,2026-04-18,2026-06-05,44,79,36,6,1,48,Referral
+R00457,Finance,Data,Canberra,2025-11-25,2025-12-26,32,109,25,6,1,31,Seek
+R00458,Operations,Finance,Adelaide,2026-04-17,2026-05-19,246,37,34,1,1,32,Referral
+R00459,Sales,Marketing,Brisbane,2026-03-05,2026-03-16,165,79,33,7,1,11,LinkedIn
+R00460,Operations,Engineering,Perth,2025-04-26,2025-05-24,35,93,13,10,2,28,Referral
+R00461,Finance,Engineering,Adelaide,2026-03-19,2026-04-08,33,24,22,5,2,20,Seek
+R00462,Technology,HR,Adelaide,2025-10-01,2025-11-25,252,42,24,7,2,55,LinkedIn
+R00463,Customer Support,Support,Melbourne,2025-02-26,2025-03-18,233,73,13,10,1,20,Graduate Program
+R00464,Sales,Support,Brisbane,2025-01-12,2025-02-20,191,31,6,6,1,39,Seek
+R00465,Finance,Support,Brisbane,2026-05-16,2026-07-04,274,69,11,10,0,49,Referral
+R00466,Operations,Marketing,Melbourne,2024-12-09,2025-01-22,213,86,15,7,2,44,Company Website
+R00467,Customer Support,Data,Sydney,2026-04-28,2026-05-13,100,103,8,2,1,15,Seek
+R00468,Finance,Engineering,Melbourne,2026-04-25,2026-07-03,118,114,38,7,1,69,Referral
+R00469,Finance,Engineering,Sydney,2025-05-15,2025-06-06,57,113,16,11,1,22,LinkedIn
+R00470,Sales,Support,Canberra,2026-01-23,2026-02-28,137,75,13,1,1,36,Company Website
+R00471,Data & Analytics,Sales,Perth,2025-09-04,2025-10-05,145,104,20,11,3,31,Referral
+R00472,Operations,Finance,Perth,2025-08-03,2025-09-30,33,69,33,1,1,58,Company Website
+R00473,Sales,Marketing,Melbourne,2025-08-18,2025-09-14,258,76,23,8,0,27,Seek
+R00474,Sales,Engineering,Sydney,2025-02-18,2025-04-25,178,51,42,2,0,66,Company Website
+R00475,Finance,HR,Sydney,2025-06-13,2025-07-19,235,72,33,6,3,36,Seek
+R00476,Finance,Engineering,Canberra,2026-03-27,2026-05-08,136,40,29,9,2,42,Agency
+R00477,Marketing,Marketing,Perth,2025-01-18,2025-03-09,25,105,9,6,1,50,Graduate Program
+R00478,Finance,HR,Brisbane,2025-04-18,2025-06-03,174,15,16,10,2,46,Referral
+R00479,Sales,Engineering,Perth,2025-04-23,2025-06-04,142,48,23,7,3,42,Referral
+R00480,People & Culture,Sales,Melbourne,2025-07-02,2025-08-23,225,64,31,6,1,52,Referral
+R00481,Marketing,Data,Sydney,2026-02-01,2026-03-06,177,98,35,7,2,33,Company Website
+R00482,Operations,Support,Adelaide,2025-08-16,2025-09-23,271,69,41,4,2,38,Graduate Program
+R00483,Sales,Sales,Canberra,2024-12-31,2025-02-07,217,112,13,10,0,38,LinkedIn
+R00484,People & Culture,Data,Melbourne,2025-08-25,2025-10-24,265,89,18,3,1,60,Seek
+R00485,Customer Support,Sales,Perth,2025-04-09,2025-05-08,175,82,37,10,1,29,Seek
+R00486,Technology,Marketing,Sydney,2025-12-24,2026-01-21,82,91,37,5,1,28,LinkedIn
+R00487,Sales,Support,Sydney,2026-02-25,2026-04-08,271,108,30,4,3,42,Agency
+R00488,Sales,Operations,Sydney,2025-05-18,2025-07-03,154,66,25,5,2,46,Company Website
+R00489,Technology,Data,Adelaide,2025-02-22,2025-04-08,186,80,32,1,3,45,Agency
+R00490,Customer Support,Engineering,Adelaide,2025-04-18,2025-05-28,78,30,36,10,1,40,LinkedIn
+R00491,Operations,Marketing,Brisbane,2025-04-09,2025-06-01,164,67,10,4,2,53,Seek
+R00492,Technology,Support,Brisbane,2025-05-22,2025-07-10,46,25,38,8,1,49,Graduate Program
+R00493,Technology,Engineering,Brisbane,2025-06-14,2025-07-15,140,106,22,4,1,31,Referral
+R00494,Sales,HR,Sydney,2025-10-20,2025-12-05,150,47,20,6,2,46,Referral
+R00495,Technology,Engineering,Perth,2025-12-25,2026-02-01,217,48,23,9,1,38,Company Website
+R00496,Marketing,Marketing,Canberra,2025-08-10,2025-09-30,132,18,36,9,2,51,LinkedIn
+R00497,People & Culture,Data,Adelaide,2026-02-03,2026-03-08,115,53,22,10,0,33,Agency
+R00498,Operations,Engineering,Sydney,2026-01-31,2026-02-23,91,103,14,2,1,23,LinkedIn
+R00499,Data & Analytics,Sales,Perth,2025-11-13,2025-12-26,274,99,19,9,0,43,LinkedIn
+R00500,Marketing,Marketing,Adelaide,2025-08-10,2025-09-27,153,22,21,4,3,48,Company Website
+R00501,Technology,Operations,Melbourne,2025-12-23,2026-02-07,271,70,7,1,1,46,LinkedIn
+R00502,Sales,Data,Canberra,2025-11-12,2026-01-07,65,41,17,1,2,56,Referral
+R00503,Operations,Engineering,Melbourne,2025-06-08,2025-07-13,113,21,25,10,2,35,Agency
+R00504,Finance,HR,Perth,2025-06-04,2025-08-03,158,34,6,7,0,60,LinkedIn
+R00505,Technology,Sales,Brisbane,2026-03-29,2026-05-16,231,52,43,7,0,48,Agency
+R00506,Sales,Data,Sydney,2026-03-12,2026-04-30,235,83,7,1,1,49,Graduate Program
+R00507,Data & Analytics,Data,Melbourne,2026-01-12,2026-02-12,178,70,22,1,1,31,LinkedIn
+R00508,Operations,Data,Perth,2025-02-18,2025-04-17,250,60,12,3,1,58,Agency
+R00509,Sales,Marketing,Adelaide,2025-11-19,2026-01-07,122,18,27,5,1,49,LinkedIn
+R00510,People & Culture,Finance,Canberra,2025-07-15,2025-08-16,122,70,32,11,1,32,Graduate Program
+R00511,Customer Support,Sales,Sydney,2026-01-15,2026-02-07,80,43,4,6,2,23,Referral
+R00512,Technology,Support,Perth,2024-12-10,2025-02-06,141,64,41,11,1,58,Agency
+R00513,Sales,Sales,Perth,2025-01-25,2025-03-08,180,101,33,10,2,42,Graduate Program
+R00514,People & Culture,HR,Melbourne,2026-02-10,2026-04-08,38,83,37,8,3,57,Company Website
+R00515,Finance,Operations,Canberra,2025-11-01,2025-12-10,44,41,17,8,2,39,Referral
+R00516,Sales,Support,Brisbane,2026-02-24,2026-03-22,152,40,6,7,3,26,Seek
+R00517,Marketing,Finance,Adelaide,2025-10-10,2025-12-04,145,109,41,7,1,55,Referral
+R00518,Finance,Support,Sydney,2026-02-12,2026-03-14,168,73,5,1,1,30,Seek
+R00519,Sales,Finance,Canberra,2025-11-13,2025-12-14,188,16,35,5,1,31,Company Website
+R00520,Data & Analytics,Engineering,Adelaide,2025-08-21,2025-10-01,206,93,14,3,3,41,Company Website
+R00521,Sales,Operations,Melbourne,2024-12-19,2025-01-22,167,68,34,10,2,34,Company Website
+R00522,Sales,Finance,Perth,2025-05-30,2025-06-09,166,57,17,7,3,10,Referral
+R00523,Sales,Data,Sydney,2025-03-21,2025-04-29,103,72,36,8,3,39,Referral
+R00524,Technology,Data,Canberra,2025-01-30,2025-03-08,96,12,17,2,3,37,Agency
+R00525,Sales,Data,Perth,2025-09-18,2025-10-16,200,108,13,3,1,28,Referral
+R00526,Marketing,Operations,Perth,2025-12-26,2026-01-26,29,15,8,6,1,31,LinkedIn
+R00527,People & Culture,Sales,Adelaide,2025-08-24,2025-10-16,150,55,36,5,3,53,Agency
+R00528,Data & Analytics,Sales,Melbourne,2025-05-25,2025-06-23,260,79,15,6,2,29,Agency
+R00529,Sales,HR,Adelaide,2026-05-05,2026-06-28,68,76,42,10,1,54,Referral
+R00530,Data & Analytics,Support,Brisbane,2025-03-27,2025-05-07,249,42,22,6,1,41,Seek
+R00531,Customer Support,Marketing,Canberra,2025-07-16,2025-08-10,49,66,35,4,1,25,LinkedIn
+R00532,People & Culture,Engineering,Sydney,2025-03-19,2025-04-26,229,94,15,7,1,38,Agency
+R00533,Data & Analytics,Support,Adelaide,2026-02-17,2026-03-21,110,36,35,8,1,32,Seek
+R00534,Marketing,Support,Sydney,2024-12-21,2025-01-13,47,40,31,2,2,23,LinkedIn
+R00535,Marketing,HR,Sydney,2025-09-17,2025-10-28,67,75,35,5,1,41,Agency
+R00536,Customer Support,Marketing,Sydney,2026-01-06,2026-02-28,81,86,22,3,1,53,Graduate Program
+R00537,Sales,Support,Melbourne,2025-01-22,2025-03-18,256,96,14,4,1,55,Seek
+R00538,Marketing,Support,Canberra,2026-03-03,2026-04-11,276,11,38,11,3,39,Company Website
+R00539,Technology,Data,Sydney,2026-02-15,2026-03-21,224,16,41,5,1,34,Referral
+R00540,Technology,Finance,Adelaide,2025-09-24,2025-11-05,194,90,43,4,2,42,Referral
+R00541,Data & Analytics,Engineering,Sydney,2026-02-24,2026-03-16,50,62,30,3,1,20,Seek
+R00542,Finance,Data,Adelaide,2026-03-27,2026-05-02,194,100,6,2,2,36,Referral
+R00543,Customer Support,Finance,Melbourne,2025-08-04,2025-09-22,80,72,17,11,3,49,Agency
+R00544,Data & Analytics,Finance,Adelaide,2024-12-14,2025-01-11,238,29,41,3,2,28,Seek
+R00545,Technology,Engineering,Sydney,2025-01-07,2025-02-12,143,32,35,10,0,36,Referral
+R00546,Sales,Operations,Adelaide,2025-05-08,2025-06-17,251,80,18,5,2,40,Agency
+R00547,Sales,Operations,Brisbane,2025-01-15,2025-02-18,135,112,42,10,2,34,LinkedIn
+R00548,Finance,HR,Sydney,2026-05-26,2026-07-04,204,43,8,2,1,39,LinkedIn
+R00549,Finance,Operations,Brisbane,2025-11-21,2026-01-10,41,71,35,9,3,50,Seek
+R00550,Technology,Engineering,Sydney,2026-05-28,2026-06-27,78,47,19,1,1,30,LinkedIn
+R00551,Customer Support,Data,Sydney,2025-03-04,2025-04-09,104,91,11,11,1,36,Referral
+R00552,Data & Analytics,Support,Melbourne,2024-12-15,2025-01-19,269,27,18,9,1,35,Referral
+R00553,Operations,Support,Perth,2025-06-05,2025-07-14,178,28,13,6,2,39,Graduate Program
+R00554,Data & Analytics,Finance,Perth,2026-03-26,2026-05-01,167,117,26,3,2,36,Agency
+R00555,Marketing,Engineering,Perth,2026-02-20,2026-03-18,163,13,35,8,0,26,Graduate Program
+R00556,Technology,Data,Brisbane,2025-08-12,2025-09-17,111,49,23,8,1,36,Graduate Program
+R00557,Technology,Marketing,Adelaide,2025-06-15,2025-07-19,119,53,34,1,1,34,LinkedIn
+R00558,Marketing,Finance,Adelaide,2026-05-30,2026-07-09,233,54,33,1,1,40,Referral
+R00559,People & Culture,Marketing,Canberra,2025-07-08,2025-08-03,200,117,29,5,2,26,Company Website
+R00560,Sales,Marketing,Perth,2025-12-17,2026-01-16,113,75,16,11,2,30,Agency
+R00561,Finance,Marketing,Sydney,2025-08-06,2025-09-05,48,117,37,8,2,30,LinkedIn
+R00562,Technology,Operations,Adelaide,2025-06-29,2025-08-17,39,101,33,4,1,49,Referral
+R00563,People & Culture,HR,Melbourne,2025-02-28,2025-03-26,123,52,38,11,2,26,Referral
+R00564,Sales,Support,Melbourne,2025-08-28,2025-09-24,269,81,25,7,2,27,Seek
+R00565,Sales,Support,Canberra,2025-12-01,2025-12-31,150,21,34,9,3,30,Seek
+R00566,Sales,Sales,Melbourne,2025-08-14,2025-09-09,189,41,24,7,0,26,LinkedIn
+R00567,Finance,Engineering,Sydney,2025-12-05,2026-01-07,254,13,19,3,2,33,LinkedIn
+R00568,Customer Support,Finance,Perth,2025-01-31,2025-02-20,184,18,6,8,0,20,Agency
+R00569,Marketing,Finance,Sydney,2024-12-25,2025-02-01,145,77,29,4,1,38,Referral
+R00570,Sales,Finance,Canberra,2026-01-24,2026-03-21,63,61,34,4,1,56,Seek
+R00571,Customer Support,Finance,Sydney,2025-07-20,2025-08-17,96,20,17,11,1,28,Company Website
+R00572,Marketing,HR,Melbourne,2025-09-14,2025-10-17,75,23,37,9,0,33,Seek
+R00573,Marketing,Finance,Canberra,2024-12-11,2025-01-22,109,36,35,10,1,42,Seek
+R00574,Finance,Operations,Sydney,2025-01-29,2025-02-16,62,47,39,6,1,18,Company Website
+R00575,Data & Analytics,Support,Perth,2026-03-30,2026-04-26,36,117,16,9,1,27,Referral
+R00576,Technology,Finance,Canberra,2025-02-23,2025-04-08,213,89,33,3,0,44,Seek
+R00577,Technology,Data,Sydney,2025-12-17,2026-01-25,229,110,13,8,2,39,Seek
+R00578,Technology,Finance,Melbourne,2026-01-27,2026-03-15,94,20,29,11,2,47,Referral
+R00579,Technology,Finance,Perth,2025-11-20,2025-12-23,100,46,29,4,2,33,Company Website
+R00580,Data & Analytics,Operations,Brisbane,2026-03-01,2026-04-09,82,46,42,8,1,39,Company Website
+R00581,Data & Analytics,HR,Perth,2025-10-19,2025-11-15,276,113,21,1,1,27,Graduate Program
+R00582,Finance,HR,Melbourne,2025-01-18,2025-02-16,77,29,12,4,1,29,Graduate Program
+R00583,Data & Analytics,Operations,Melbourne,2025-07-07,2025-08-28,241,86,35,8,2,52,LinkedIn
+R00584,Data & Analytics,Sales,Melbourne,2025-12-25,2026-01-19,58,16,8,5,2,25,Graduate Program
+R00585,People & Culture,Engineering,Brisbane,2026-02-16,2026-02-27,155,42,41,7,0,11,Agency
+R00586,People & Culture,Data,Canberra,2025-05-14,2025-05-29,43,16,25,10,1,15,Agency
+R00587,Operations,Data,Melbourne,2026-04-02,2026-05-22,254,95,34,10,2,50,LinkedIn
+R00588,Customer Support,Sales,Canberra,2026-05-11,2026-06-09,66,88,11,3,1,29,Seek
+R00589,Operations,Finance,Canberra,2025-07-08,2025-08-09,177,46,24,3,3,32,LinkedIn
+R00590,Operations,Marketing,Melbourne,2025-11-23,2026-01-08,107,94,16,11,0,46,Seek
+R00591,Marketing,Support,Brisbane,2025-04-17,2025-05-10,52,35,42,1,1,23,Company Website
+R00592,Data & Analytics,Sales,Brisbane,2025-06-27,2025-08-14,93,102,8,7,0,48,Company Website
+R00593,People & Culture,Engineering,Canberra,2025-08-19,2025-09-06,89,24,22,10,0,18,Seek
+R00594,Sales,Engineering,Brisbane,2026-05-31,2026-06-20,200,21,26,2,1,20,Agency
+R00595,Marketing,HR,Melbourne,2026-02-05,2026-04-06,199,15,19,7,2,60,Seek
+R00596,Sales,Sales,Perth,2024-12-10,2025-01-18,129,95,7,7,1,39,Agency
+R00597,Data & Analytics,Finance,Melbourne,2025-05-12,2025-07-01,231,40,39,1,0,50,LinkedIn
+R00598,Data & Analytics,Engineering,Sydney,2025-05-19,2025-06-18,235,18,5,5,0,30,Company Website
+R00599,People & Culture,Engineering,Adelaide,2025-01-19,2025-02-24,89,74,34,11,2,36,Seek
+R00600,Operations,Support,Perth,2025-06-01,2025-07-18,224,29,24,3,1,47,LinkedIn
+R00601,Sales,Sales,Sydney,2026-03-25,2026-04-24,204,13,10,2,1,30,LinkedIn
+R00602,Operations,Engineering,Sydney,2025-01-13,2025-02-26,184,43,19,6,1,44,Graduate Program
+R00603,Operations,Marketing,Canberra,2026-02-03,2026-02-20,80,49,43,10,1,17,Agency
+R00604,Sales,Finance,Brisbane,2025-07-02,2025-07-12,168,26,40,11,3,10,Agency
+R00605,Marketing,Engineering,Canberra,2026-05-06,2026-06-16,143,96,23,9,2,41,Seek
+R00606,Sales,Engineering,Brisbane,2026-04-30,2026-06-22,57,109,20,10,0,53,Agency
+R00607,Marketing,Data,Brisbane,2025-02-11,2025-03-13,151,109,30,11,2,30,Referral
+R00608,Marketing,Engineering,Canberra,2025-08-12,2025-09-05,190,10,4,6,2,24,Graduate Program
+R00609,People & Culture,Marketing,Canberra,2026-04-29,2026-05-18,68,115,6,2,1,19,Company Website
+R00610,Technology,HR,Adelaide,2025-09-04,2025-10-02,245,23,6,6,0,28,Seek
+R00611,Data & Analytics,Data,Sydney,2026-05-26,2026-06-17,56,88,16,8,2,22,Company Website
+R00612,Customer Support,Marketing,Sydney,2025-09-18,2025-10-20,134,76,23,6,1,32,Agency
+R00613,Sales,Operations,Brisbane,2025-07-03,2025-08-08,103,105,21,6,2,36,Agency
+R00614,Marketing,Operations,Sydney,2025-12-27,2026-02-04,80,21,42,7,1,39,Graduate Program
+R00615,Technology,Sales,Canberra,2025-10-17,2025-12-05,43,67,24,3,0,49,Graduate Program
+R00616,Finance,Marketing,Canberra,2025-12-19,2026-01-07,208,34,38,5,2,19,Agency
+R00617,Technology,Marketing,Melbourne,2026-04-29,2026-06-07,234,69,9,3,1,39,Agency
+R00618,People & Culture,Support,Perth,2025-05-10,2025-06-09,246,65,23,8,0,30,Agency
+R00619,Data & Analytics,Finance,Brisbane,2025-09-20,2025-11-03,37,14,17,2,3,44,Referral
+R00620,Technology,Finance,Canberra,2025-12-04,2026-01-08,225,19,11,4,2,35,Company Website
+R00621,Technology,Support,Sydney,2026-03-03,2026-04-02,97,73,41,5,1,30,Agency
+R00622,Technology,Operations,Sydney,2025-09-09,2025-10-07,69,72,16,9,3,28,Referral
+R00623,Customer Support,Support,Brisbane,2026-02-06,2026-03-21,93,83,42,11,1,43,Graduate Program
+R00624,Operations,Finance,Canberra,2025-04-13,2025-04-30,53,53,24,5,3,17,LinkedIn
+R00625,Technology,Operations,Perth,2026-04-15,2026-05-10,57,72,7,10,0,25,Seek
+R00626,Operations,Support,Perth,2026-01-17,2026-02-27,271,50,9,4,2,41,Agency
+R00627,People & Culture,Sales,Canberra,2026-03-26,2026-04-26,174,106,34,9,2,31,Agency
+R00628,Customer Support,Marketing,Melbourne,2025-10-02,2025-12-05,26,24,44,1,1,64,Company Website
+R00629,Marketing,HR,Sydney,2025-08-21,2025-09-08,212,74,43,11,1,18,Graduate Program
+R00630,Finance,HR,Melbourne,2025-06-11,2025-08-10,256,20,31,7,1,60,Seek
+R00631,Customer Support,Marketing,Perth,2025-11-11,2025-12-24,35,12,32,5,1,43,Seek
+R00632,Marketing,HR,Sydney,2026-03-27,2026-04-22,65,62,42,7,2,26,Referral
+R00633,Finance,HR,Adelaide,2026-03-31,2026-05-02,121,37,13,6,1,32,LinkedIn
+R00634,Operations,Engineering,Canberra,2025-10-09,2025-10-28,192,69,24,5,1,19,Seek
+R00635,Sales,HR,Melbourne,2025-05-31,2025-06-25,178,69,39,6,1,25,Agency
+R00636,Technology,Engineering,Canberra,2025-05-24,2025-07-21,246,80,43,9,2,58,Referral
+R00637,Marketing,Data,Perth,2025-01-11,2025-02-23,132,52,25,10,1,43,LinkedIn
+R00638,Technology,Marketing,Brisbane,2025-01-12,2025-02-14,27,61,33,4,0,33,Graduate Program
+R00639,People & Culture,Marketing,Perth,2024-12-21,2025-01-12,104,55,39,7,1,22,Agency
+R00640,Data & Analytics,Engineering,Brisbane,2026-05-24,2026-06-09,237,20,33,1,1,16,LinkedIn
+R00641,Finance,Data,Melbourne,2025-05-24,2025-07-05,31,70,25,2,1,42,Company Website
+R00642,Marketing,Data,Brisbane,2025-09-28,2025-10-12,60,55,33,11,2,14,Company Website
+R00643,Marketing,Engineering,Sydney,2025-04-04,2025-05-16,195,119,42,6,3,42,Company Website
+R00644,Finance,HR,Perth,2025-03-25,2025-04-27,201,39,7,5,1,33,LinkedIn
+R00645,Customer Support,Marketing,Canberra,2025-05-13,2025-07-05,260,42,7,3,1,53,Agency
+R00646,Data & Analytics,HR,Sydney,2025-10-14,2025-12-04,239,26,44,6,3,51,Referral
+R00647,Finance,Sales,Perth,2025-09-09,2025-10-04,192,82,18,11,1,25,Referral
+R00648,Data & Analytics,HR,Brisbane,2025-12-17,2026-01-25,174,90,17,9,2,39,Referral
+R00649,People & Culture,Finance,Sydney,2025-11-19,2026-01-02,154,118,30,10,2,44,Agency

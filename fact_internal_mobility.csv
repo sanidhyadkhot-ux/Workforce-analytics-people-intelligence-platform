@@ -1,0 +1,521 @@
+employee_id,move_date,from_department,to_department,move_type
+E001448,2026-04-07,People & Culture,People & Culture,Role Change
+E001115,2025-10-27,Technology,Operations,Promotion
+E001065,2025-02-17,Marketing,Technology,Lateral Move
+E002288,2025-12-18,Sales,Sales,Lateral Move
+E001538,2024-01-14,Operations,Technology,Promotion
+E000669,2026-02-14,People & Culture,Marketing,Promotion
+E001584,2026-03-10,Customer Support,Operations,Secondment
+E002405,2024-09-25,Technology,Data & Analytics,Promotion
+E000498,2024-11-24,Operations,Sales,Promotion
+E002481,2026-02-07,Finance,Marketing,Promotion
+E000472,2024-11-02,Technology,Marketing,Promotion
+E000247,2025-01-10,Customer Support,Technology,Lateral Move
+E000924,2025-04-10,Customer Support,Sales,Lateral Move
+E001132,2025-08-02,Marketing,Customer Support,Lateral Move
+E000671,2025-07-30,Data & Analytics,Finance,Secondment
+E000917,2024-01-12,People & Culture,Finance,Lateral Move
+E001415,2024-03-17,Technology,Sales,Promotion
+E001607,2025-04-08,Operations,Marketing,Lateral Move
+E000403,2025-05-27,Customer Support,Customer Support,Promotion
+E001104,2025-06-22,Technology,Sales,Role Change
+E002073,2024-12-02,Marketing,Sales,Promotion
+E000720,2024-12-13,Data & Analytics,Marketing,Promotion
+E002012,2024-11-23,Marketing,Operations,Lateral Move
+E002437,2025-12-16,People & Culture,People & Culture,Promotion
+E000197,2026-05-20,Technology,Sales,Promotion
+E000892,2026-01-31,Finance,Finance,Role Change
+E001265,2025-09-22,People & Culture,Data & Analytics,Lateral Move
+E001035,2025-02-12,Customer Support,People & Culture,Role Change
+E001326,2026-05-01,Sales,People & Culture,Role Change
+E000510,2025-01-04,People & Culture,Data & Analytics,Promotion
+E001428,2026-03-08,Finance,Sales,Lateral Move
+E000195,2024-07-18,Marketing,People & Culture,Lateral Move
+E001180,2024-07-09,Operations,Finance,Promotion
+E002033,2024-11-18,Operations,Customer Support,Promotion
+E000933,2024-10-06,Data & Analytics,Technology,Promotion
+E001125,2024-07-07,People & Culture,Marketing,Secondment
+E001823,2025-12-08,Technology,Sales,Lateral Move
+E001367,2025-02-12,People & Culture,Customer Support,Role Change
+E001993,2025-09-06,Marketing,Operations,Promotion
+E001259,2024-11-30,Customer Support,Data & Analytics,Role Change
+E002275,2026-04-11,Marketing,Data & Analytics,Lateral Move
+E001274,2024-08-19,Finance,Technology,Lateral Move
+E001937,2025-11-14,Finance,Data & Analytics,Role Change
+E001267,2024-02-06,Sales,Finance,Lateral Move
+E000773,2024-11-02,People & Culture,Operations,Secondment
+E001609,2024-07-10,Sales,Technology,Secondment
+E001312,2025-03-29,Data & Analytics,Sales,Promotion
+E000135,2025-12-17,Technology,Technology,Promotion
+E001856,2025-12-24,People & Culture,Customer Support,Promotion
+E002400,2026-02-12,Sales,Sales,Promotion
+E000421,2024-12-27,Operations,Finance,Lateral Move
+E001756,2024-11-08,Sales,Sales,Promotion
+E000708,2023-12-21,Technology,Data & Analytics,Lateral Move
+E000094,2026-01-07,Technology,Customer Support,Lateral Move
+E000057,2024-01-16,Operations,Finance,Lateral Move
+E000219,2024-03-01,Technology,Marketing,Lateral Move
+E001037,2025-09-06,People & Culture,Finance,Lateral Move
+E001294,2026-02-05,Customer Support,Data & Analytics,Lateral Move
+E001953,2024-09-21,Customer Support,Technology,Promotion
+E001450,2024-12-28,People & Culture,Data & Analytics,Promotion
+E002360,2024-06-29,Technology,Finance,Promotion
+E001466,2025-04-04,People & Culture,Marketing,Lateral Move
+E000299,2026-03-04,Sales,Finance,Lateral Move
+E002178,2025-03-27,People & Culture,Technology,Promotion
+E000179,2026-05-18,People & Culture,Data & Analytics,Promotion
+E001188,2026-03-30,Technology,Data & Analytics,Promotion
+E001473,2026-02-13,Data & Analytics,Operations,Lateral Move
+E000189,2024-05-12,Finance,Customer Support,Role Change
+E000573,2023-12-18,Technology,Customer Support,Secondment
+E000434,2024-04-26,Sales,People & Culture,Lateral Move
+E000519,2025-05-28,People & Culture,People & Culture,Promotion
+E002347,2026-05-07,Marketing,People & Culture,Lateral Move
+E002272,2025-04-18,People & Culture,Customer Support,Lateral Move
+E001085,2024-11-27,People & Culture,Sales,Lateral Move
+E001289,2024-09-10,Finance,Operations,Role Change
+E001124,2024-06-15,Data & Analytics,People & Culture,Lateral Move
+E001342,2026-04-02,Finance,Marketing,Lateral Move
+E002257,2024-01-15,Finance,Customer Support,Lateral Move
+E001491,2024-09-14,Sales,Finance,Lateral Move
+E000044,2025-04-03,Technology,Data & Analytics,Lateral Move
+E001879,2026-01-25,People & Culture,Sales,Promotion
+E000451,2024-05-25,Technology,Marketing,Lateral Move
+E002046,2025-06-11,Operations,Finance,Promotion
+E000045,2024-04-07,Sales,Finance,Promotion
+E001284,2025-02-12,Sales,Data & Analytics,Promotion
+E001968,2025-08-28,Finance,Sales,Promotion
+E002091,2026-01-28,Marketing,Technology,Secondment
+E000255,2025-09-26,Operations,Finance,Promotion
+E001946,2024-03-01,Finance,Customer Support,Lateral Move
+E001875,2025-12-31,People & Culture,Customer Support,Promotion
+E001863,2025-12-10,Finance,Data & Analytics,Role Change
+E000565,2024-08-03,Finance,Data & Analytics,Secondment
+E000213,2025-03-05,People & Culture,Data & Analytics,Lateral Move
+E000867,2024-05-06,Data & Analytics,Customer Support,Lateral Move
+E000743,2026-04-23,Marketing,Customer Support,Lateral Move
+E001252,2024-07-25,Marketing,Operations,Promotion
+E001048,2024-06-11,Data & Analytics,Operations,Lateral Move
+E001737,2025-08-20,Operations,Finance,Role Change
+E001018,2024-05-01,Operations,Finance,Promotion
+E000171,2026-05-02,People & Culture,Sales,Secondment
+E002097,2025-12-04,People & Culture,Technology,Lateral Move
+E002488,2026-02-22,Data & Analytics,Marketing,Role Change
+E002218,2026-04-07,People & Culture,Technology,Promotion
+E001798,2026-03-20,Operations,Data & Analytics,Secondment
+E000545,2024-11-01,Finance,Operations,Promotion
+E001222,2024-03-20,Data & Analytics,Operations,Promotion
+E000464,2025-02-27,Sales,Operations,Secondment
+E000989,2025-11-06,Data & Analytics,People & Culture,Promotion
+E001322,2026-01-14,Finance,Customer Support,Lateral Move
+E000603,2024-07-10,Operations,Technology,Promotion
+E001337,2024-02-17,People & Culture,People & Culture,Promotion
+E002340,2024-09-11,Operations,Customer Support,Lateral Move
+E001261,2026-04-03,Customer Support,Sales,Lateral Move
+E002115,2024-01-08,Marketing,Marketing,Promotion
+E000808,2025-10-30,Marketing,Data & Analytics,Secondment
+E000887,2024-10-03,Technology,Technology,Secondment
+E001583,2024-04-14,Operations,Finance,Promotion
+E001615,2024-05-21,Technology,Finance,Lateral Move
+E001838,2024-05-10,People & Culture,Customer Support,Promotion
+E001874,2024-02-16,Technology,Operations,Role Change
+E000283,2024-11-11,Customer Support,Data & Analytics,Promotion
+E000211,2024-08-03,Customer Support,Operations,Lateral Move
+E000112,2025-10-29,Customer Support,Technology,Lateral Move
+E001921,2025-07-18,Operations,Marketing,Lateral Move
+E002166,2024-03-01,People & Culture,Technology,Promotion
+E000458,2025-08-16,Technology,Sales,Promotion
+E000820,2024-05-21,People & Culture,Data & Analytics,Lateral Move
+E002185,2025-04-27,People & Culture,Sales,Promotion
+E001656,2024-06-28,People & Culture,Sales,Promotion
+E000253,2025-01-31,Data & Analytics,Technology,Promotion
+E000252,2025-10-23,Sales,Sales,Lateral Move
+E001540,2024-11-17,Marketing,Operations,Role Change
+E002130,2024-12-24,Data & Analytics,Marketing,Lateral Move
+E001927,2025-05-03,Finance,Operations,Lateral Move
+E001019,2026-04-11,Data & Analytics,People & Culture,Lateral Move
+E000423,2025-08-21,Marketing,Technology,Role Change
+E001176,2025-03-30,Technology,Sales,Lateral Move
+E000621,2025-10-06,Customer Support,Technology,Role Change
+E000174,2024-10-23,Technology,Data & Analytics,Promotion
+E000487,2024-03-04,Technology,Customer Support,Lateral Move
+E001986,2024-09-21,People & Culture,Sales,Promotion
+E001081,2024-04-20,Finance,Customer Support,Promotion
+E001118,2025-05-19,Marketing,Sales,Lateral Move
+E001358,2024-04-18,Finance,Technology,Promotion
+E001042,2025-09-04,Marketing,Customer Support,Role Change
+E001091,2026-01-24,Marketing,Operations,Secondment
+E001356,2024-01-07,People & Culture,People & Culture,Promotion
+E000212,2025-08-21,Data & Analytics,Data & Analytics,Promotion
+E000614,2025-10-26,Finance,Customer Support,Secondment
+E002150,2024-05-19,Sales,Customer Support,Promotion
+E000465,2025-01-28,Customer Support,Data & Analytics,Role Change
+E001468,2024-05-12,Operations,Customer Support,Promotion
+E000555,2025-11-26,Operations,Marketing,Lateral Move
+E000908,2024-03-15,Operations,Customer Support,Promotion
+E000994,2025-06-25,Finance,People & Culture,Lateral Move
+E001969,2025-03-01,Customer Support,Marketing,Promotion
+E001789,2024-07-25,Customer Support,Data & Analytics,Lateral Move
+E001599,2025-09-06,Sales,Customer Support,Promotion
+E000097,2025-08-24,Technology,Marketing,Promotion
+E001965,2024-10-05,Technology,Technology,Promotion
+E001365,2024-11-27,Customer Support,Operations,Promotion
+E001925,2024-02-24,Data & Analytics,Sales,Lateral Move
+E000612,2023-12-20,Data & Analytics,Data & Analytics,Promotion
+E000446,2025-10-14,Technology,Finance,Promotion
+E000238,2025-04-24,Finance,Technology,Lateral Move
+E002311,2025-03-05,Operations,Technology,Role Change
+E000874,2024-08-14,Data & Analytics,Operations,Promotion
+E002498,2024-06-21,Finance,Operations,Lateral Move
+E002055,2024-06-04,Technology,Customer Support,Lateral Move
+E001674,2025-05-18,Technology,Data & Analytics,Promotion
+E002123,2025-04-29,Data & Analytics,Data & Analytics,Lateral Move
+E000840,2025-09-10,Operations,Operations,Lateral Move
+E000582,2024-03-08,Data & Analytics,Finance,Lateral Move
+E001282,2024-11-11,Finance,Finance,Promotion
+E000980,2024-10-07,Marketing,Technology,Role Change
+E000791,2025-09-13,Technology,People & Culture,Promotion
+E000842,2025-11-19,Technology,Operations,Secondment
+E000483,2026-03-06,People & Culture,Marketing,Secondment
+E001911,2024-10-04,Operations,Sales,Lateral Move
+E000622,2024-12-23,Customer Support,Sales,Lateral Move
+E001503,2024-03-10,People & Culture,Technology,Secondment
+E000333,2025-02-18,Sales,Technology,Promotion
+E000479,2025-04-28,Technology,Data & Analytics,Promotion
+E001495,2024-02-13,Sales,Data & Analytics,Role Change
+E000508,2024-12-16,Technology,Data & Analytics,Promotion
+E001451,2024-12-01,Customer Support,Technology,Lateral Move
+E002424,2025-07-11,Sales,Marketing,Role Change
+E000644,2026-01-24,People & Culture,Customer Support,Lateral Move
+E000481,2024-04-16,Operations,Sales,Lateral Move
+E001456,2026-03-17,Data & Analytics,Sales,Promotion
+E002395,2025-09-13,Customer Support,Sales,Promotion
+E001012,2024-02-13,Data & Analytics,Finance,Promotion
+E000765,2026-05-19,Data & Analytics,Operations,Promotion
+E001290,2024-09-14,People & Culture,Technology,Role Change
+E001224,2025-09-01,Finance,Technology,Promotion
+E001334,2025-05-14,Operations,Data & Analytics,Promotion
+E000618,2024-01-13,People & Culture,Operations,Promotion
+E000522,2024-12-29,Marketing,Finance,Secondment
+E000583,2024-11-24,Operations,Operations,Promotion
+E001059,2026-05-30,Finance,Sales,Lateral Move
+E001407,2025-03-06,Operations,Sales,Lateral Move
+E000297,2024-05-10,Sales,People & Culture,Lateral Move
+E002443,2025-04-23,Technology,Customer Support,Promotion
+E001062,2025-12-02,Sales,Customer Support,Lateral Move
+E000858,2025-07-22,People & Culture,Marketing,Role Change
+E001693,2026-03-01,Operations,Marketing,Promotion
+E000408,2024-03-03,Technology,Technology,Promotion
+E001079,2024-01-05,People & Culture,Operations,Secondment
+E001084,2026-05-17,Sales,Technology,Promotion
+E000169,2024-12-19,Data & Analytics,Data & Analytics,Role Change
+E002181,2024-07-25,Data & Analytics,Marketing,Role Change
+E000240,2024-09-02,Sales,Data & Analytics,Lateral Move
+E002306,2025-05-10,People & Culture,Sales,Promotion
+E001998,2024-02-10,Data & Analytics,Marketing,Lateral Move
+E001902,2025-07-13,Marketing,Data & Analytics,Secondment
+E001051,2025-09-15,Data & Analytics,Sales,Lateral Move
+E001913,2025-05-04,Customer Support,People & Culture,Promotion
+E001868,2025-05-28,People & Culture,Technology,Promotion
+E002096,2024-03-24,Customer Support,Sales,Promotion
+E000523,2024-11-13,Data & Analytics,Sales,Role Change
+E001738,2025-09-05,Customer Support,Operations,Promotion
+E002473,2025-03-01,Sales,Marketing,Promotion
+E001848,2025-03-11,Data & Analytics,Technology,Secondment
+E002369,2025-11-21,Data & Analytics,People & Culture,Role Change
+E002250,2025-04-02,People & Culture,Operations,Lateral Move
+E001884,2026-01-14,Operations,Marketing,Lateral Move
+E001512,2023-12-18,Marketing,Finance,Role Change
+E001460,2025-08-03,People & Culture,Sales,Promotion
+E001939,2024-10-23,Sales,Data & Analytics,Lateral Move
+E001724,2025-04-19,Customer Support,Operations,Lateral Move
+E002026,2025-12-10,Data & Analytics,Marketing,Role Change
+E001608,2026-04-27,Finance,Operations,Lateral Move
+E001978,2026-04-06,Technology,Marketing,Lateral Move
+E000509,2025-10-28,Finance,Finance,Lateral Move
+E000633,2024-10-20,People & Culture,Technology,Promotion
+E000916,2025-08-11,Operations,Sales,Promotion
+E000260,2025-01-13,People & Culture,Data & Analytics,Promotion
+E001396,2025-12-01,Operations,Technology,Lateral Move
+E002296,2026-03-14,People & Culture,Data & Analytics,Lateral Move
+E002322,2026-05-07,Operations,Marketing,Promotion
+E000803,2023-12-20,Operations,Sales,Lateral Move
+E001936,2026-01-31,Customer Support,People & Culture,Role Change
+E001197,2024-01-26,Marketing,Data & Analytics,Lateral Move
+E001945,2025-04-20,Sales,Operations,Lateral Move
+E000757,2025-05-08,People & Culture,Marketing,Lateral Move
+E000802,2025-08-17,Sales,Sales,Lateral Move
+E000234,2025-07-31,Data & Analytics,Technology,Lateral Move
+E001515,2024-04-29,Operations,Sales,Role Change
+E000941,2026-05-05,Customer Support,Technology,Lateral Move
+E000999,2024-10-27,Data & Analytics,Operations,Role Change
+E001103,2024-09-03,Marketing,Technology,Secondment
+E001464,2024-10-07,Finance,People & Culture,Role Change
+E001877,2025-04-26,Data & Analytics,Sales,Secondment
+E001226,2024-01-27,People & Culture,Marketing,Promotion
+E000325,2026-01-09,Marketing,Data & Analytics,Promotion
+E001764,2024-10-20,Data & Analytics,Finance,Lateral Move
+E001954,2026-02-16,Operations,Marketing,Lateral Move
+E001378,2025-12-11,Sales,Data & Analytics,Promotion
+E000101,2025-10-20,Operations,Technology,Promotion
+E002482,2024-06-12,Customer Support,Finance,Promotion
+E001341,2026-01-14,People & Culture,Marketing,Lateral Move
+E000388,2025-09-30,People & Culture,Operations,Lateral Move
+E001955,2025-04-07,Operations,Customer Support,Secondment
+E000180,2024-10-30,Operations,People & Culture,Role Change
+E001695,2024-05-07,Sales,Sales,Promotion
+E001663,2026-02-15,Finance,Data & Analytics,Promotion
+E001305,2024-06-08,People & Culture,Operations,Secondment
+E000928,2026-05-01,People & Culture,Marketing,Promotion
+E001431,2025-08-06,Data & Analytics,Sales,Role Change
+E002269,2025-11-04,Operations,People & Culture,Lateral Move
+E000142,2024-04-30,Customer Support,Operations,Secondment
+E000369,2024-03-03,Finance,Technology,Lateral Move
+E002446,2025-07-01,Finance,Operations,Lateral Move
+E001086,2024-10-17,Technology,Technology,Lateral Move
+E000368,2024-09-24,Technology,Data & Analytics,Lateral Move
+E001675,2026-02-16,Marketing,Finance,Secondment
+E001045,2025-05-15,Sales,Data & Analytics,Promotion
+E000319,2026-04-28,Technology,Data & Analytics,Promotion
+E001539,2025-06-02,Operations,Technology,Secondment
+E000248,2024-07-03,Operations,Data & Analytics,Promotion
+E000322,2025-09-26,Data & Analytics,Technology,Lateral Move
+E001834,2024-02-16,Technology,Customer Support,Role Change
+E001840,2026-04-25,Data & Analytics,Sales,Role Change
+E001000,2024-04-16,Finance,Operations,Role Change
+E000943,2024-07-25,Sales,Finance,Promotion
+E001773,2026-02-10,Finance,Sales,Role Change
+E000030,2025-01-21,Finance,Data & Analytics,Role Change
+E001300,2024-09-18,Sales,Finance,Promotion
+E001994,2024-09-21,Finance,Operations,Promotion
+E001915,2024-06-30,Finance,Finance,Lateral Move
+E000696,2025-07-27,Sales,People & Culture,Role Change
+E002471,2024-04-16,Finance,Technology,Role Change
+E002029,2024-08-05,Data & Analytics,Customer Support,Promotion
+E001601,2025-01-24,Finance,People & Culture,Promotion
+E002330,2025-08-08,Finance,Operations,Role Change
+E001232,2026-04-17,People & Culture,Finance,Promotion
+E002174,2026-02-05,Finance,Technology,Promotion
+E001916,2024-10-17,Sales,Customer Support,Lateral Move
+E001730,2026-05-02,Sales,Sales,Role Change
+E001707,2024-06-21,Marketing,Technology,Promotion
+E001704,2026-01-06,Operations,Technology,Role Change
+E000756,2025-05-14,Technology,Marketing,Lateral Move
+E001331,2025-06-26,People & Culture,Operations,Lateral Move
+E000354,2024-10-27,People & Culture,Operations,Lateral Move
+E000209,2024-02-07,Finance,Technology,Promotion
+E002145,2026-03-04,Customer Support,Marketing,Promotion
+E000904,2023-12-21,People & Culture,Customer Support,Promotion
+E000953,2025-04-26,People & Culture,Customer Support,Secondment
+E001338,2025-02-23,Marketing,Customer Support,Lateral Move
+E001552,2025-03-18,Sales,Marketing,Role Change
+E001568,2025-12-16,Customer Support,Sales,Lateral Move
+E001944,2024-05-17,Finance,Technology,Role Change
+E000486,2025-06-30,Technology,Finance,Secondment
+E001630,2025-08-12,Sales,Marketing,Promotion
+E002040,2025-06-03,Data & Analytics,Finance,Lateral Move
+E000200,2025-09-21,Data & Analytics,Sales,Lateral Move
+E000230,2026-04-15,Operations,Finance,Lateral Move
+E000811,2025-02-22,Technology,Data & Analytics,Lateral Move
+E000788,2025-09-20,Marketing,Technology,Promotion
+E000411,2024-04-02,People & Culture,Finance,Secondment
+E000630,2025-03-28,Marketing,Sales,Lateral Move
+E001511,2025-05-13,Operations,Customer Support,Role Change
+E000663,2025-03-08,People & Culture,Operations,Lateral Move
+E002143,2024-08-26,Technology,Operations,Promotion
+E001919,2024-09-24,Data & Analytics,Data & Analytics,Promotion
+E002335,2024-10-18,People & Culture,Data & Analytics,Role Change
+E001270,2024-03-27,Technology,Technology,Lateral Move
+E000070,2025-03-27,Technology,Technology,Promotion
+E000444,2024-10-08,Marketing,Operations,Promotion
+E002148,2026-03-30,Sales,Data & Analytics,Promotion
+E002242,2026-05-12,Customer Support,Finance,Promotion
+E001585,2024-03-22,Marketing,Finance,Promotion
+E000232,2024-09-09,Technology,Technology,Secondment
+E000441,2025-03-05,Operations,Marketing,Secondment
+E001628,2025-06-20,Marketing,Customer Support,Secondment
+E001323,2024-08-20,Data & Analytics,Customer Support,Lateral Move
+E001279,2025-01-25,Data & Analytics,Operations,Lateral Move
+E000818,2026-03-25,Data & Analytics,Data & Analytics,Lateral Move
+E000600,2023-12-28,Finance,Technology,Secondment
+E001057,2024-11-10,Sales,Finance,Lateral Move
+E000415,2024-01-21,Sales,Operations,Secondment
+E000680,2026-01-25,Operations,Operations,Promotion
+E001519,2026-01-02,Finance,Technology,Lateral Move
+E001117,2026-03-13,Customer Support,Technology,Lateral Move
+E000280,2025-03-09,Customer Support,Sales,Lateral Move
+E001386,2025-02-22,Data & Analytics,Marketing,Lateral Move
+E000409,2024-11-01,People & Culture,Operations,Lateral Move
+E001092,2026-02-14,Operations,Data & Analytics,Secondment
+E002283,2025-12-23,Technology,Sales,Promotion
+E001217,2025-01-21,Customer Support,Technology,Lateral Move
+E002079,2024-07-19,Customer Support,Operations,Role Change
+E000499,2025-11-29,Technology,Data & Analytics,Lateral Move
+E001709,2024-07-05,Finance,Sales,Promotion
+E002027,2025-11-25,Finance,Technology,Promotion
+E000790,2025-05-21,Marketing,Operations,Secondment
+E001071,2026-03-28,Data & Analytics,Operations,Promotion
+E002266,2024-06-10,Data & Analytics,Finance,Lateral Move
+E000436,2026-03-08,Sales,Sales,Lateral Move
+E002044,2025-09-28,Operations,Data & Analytics,Role Change
+E001880,2025-05-15,Customer Support,Finance,Promotion
+E000783,2024-05-28,Technology,Data & Analytics,Promotion
+E001477,2024-04-14,Operations,Sales,Secondment
+E001832,2026-02-23,People & Culture,Technology,Role Change
+E001837,2024-05-03,Technology,Data & Analytics,Promotion
+E000150,2025-12-30,Sales,Sales,Lateral Move
+E001195,2024-10-15,Technology,Data & Analytics,Role Change
+E002452,2025-10-04,Technology,Operations,Lateral Move
+E001242,2025-04-13,Operations,Operations,Role Change
+E001056,2023-12-30,Customer Support,Operations,Secondment
+E001770,2024-01-09,Marketing,Marketing,Lateral Move
+E001690,2025-12-10,Marketing,Operations,Secondment
+E002094,2024-09-03,Operations,Data & Analytics,Lateral Move
+E002193,2024-01-13,Finance,Data & Analytics,Promotion
+E001930,2024-07-27,Finance,People & Culture,Lateral Move
+E000164,2024-02-13,Technology,Technology,Role Change
+E000439,2026-03-13,People & Culture,Technology,Promotion
+E001026,2025-08-30,Finance,Technology,Promotion
+E001383,2024-08-31,Operations,Marketing,Lateral Move
+E001979,2025-03-19,Customer Support,Sales,Promotion
+E000830,2026-04-04,People & Culture,Customer Support,Lateral Move
+E000655,2025-08-13,Sales,Operations,Lateral Move
+E000529,2026-03-31,Sales,Sales,Lateral Move
+E001134,2025-05-20,Operations,Finance,Secondment
+E000050,2025-10-22,Operations,Technology,Promotion
+E000068,2024-07-31,Marketing,People & Culture,Lateral Move
+E002017,2024-09-03,Marketing,Data & Analytics,Role Change
+E001371,2025-05-20,Technology,Sales,Lateral Move
+E002271,2024-10-19,People & Culture,Technology,Lateral Move
+E000049,2026-02-25,Technology,People & Culture,Promotion
+E001335,2024-12-11,Customer Support,People & Culture,Promotion
+E001682,2025-08-16,Marketing,Technology,Promotion
+E000839,2024-06-07,Operations,Data & Analytics,Secondment
+E002163,2025-06-13,Operations,Finance,Role Change
+E000125,2026-04-22,Finance,Data & Analytics,Promotion
+E000611,2025-01-31,Sales,Technology,Lateral Move
+E001861,2024-12-08,Sales,Sales,Role Change
+E002333,2024-12-29,Finance,Data & Analytics,Promotion
+E001513,2025-01-22,Technology,People & Culture,Promotion
+E000742,2024-05-13,Customer Support,Customer Support,Lateral Move
+E000026,2025-03-09,Data & Analytics,Sales,Promotion
+E002389,2024-03-15,Operations,Operations,Secondment
+E001753,2025-01-16,Customer Support,Operations,Lateral Move
+E001534,2024-03-31,Sales,Operations,Lateral Move
+E001816,2024-03-25,Finance,Operations,Lateral Move
+E001617,2026-03-02,Customer Support,Technology,Lateral Move
+E001455,2024-12-15,Data & Analytics,Marketing,Secondment
+E000566,2024-08-27,Data & Analytics,Operations,Lateral Move
+E000846,2025-10-31,Finance,Data & Analytics,Role Change
+E002490,2026-03-18,Technology,Technology,Lateral Move
+E001457,2025-07-12,Finance,Sales,Secondment
+E000362,2025-11-26,Data & Analytics,Finance,Lateral Move
+E001566,2025-10-18,Customer Support,Finance,Role Change
+E002499,2024-02-18,Customer Support,Technology,Secondment
+E002415,2025-04-20,People & Culture,Marketing,Role Change
+E001835,2024-12-24,Data & Analytics,Sales,Role Change
+E001785,2025-06-06,People & Culture,Sales,Secondment
+E000431,2024-06-08,Operations,Data & Analytics,Lateral Move
+E002310,2025-04-04,Operations,Finance,Promotion
+E000638,2024-10-19,Marketing,Technology,Promotion
+E002188,2026-06-01,Marketing,Finance,Lateral Move
+E000652,2025-06-22,Finance,Marketing,Lateral Move
+E000241,2026-04-19,Technology,Marketing,Secondment
+E000694,2024-07-02,People & Culture,Operations,Role Change
+E000071,2024-05-26,Operations,Data & Analytics,Promotion
+E002233,2025-03-19,People & Culture,Finance,Promotion
+E000651,2025-09-05,Operations,Technology,Role Change
+E002019,2025-09-16,Technology,Customer Support,Promotion
+E000074,2024-05-23,Data & Analytics,Technology,Lateral Move
+E001164,2025-06-02,People & Culture,People & Culture,Lateral Move
+E000351,2024-12-18,Customer Support,Finance,Promotion
+E002290,2024-12-31,Operations,Technology,Lateral Move
+E002169,2024-10-05,Operations,Finance,Lateral Move
+E001099,2026-02-01,People & Culture,Operations,Lateral Move
+E001447,2025-01-07,Operations,Technology,Secondment
+E002329,2024-01-23,Marketing,People & Culture,Promotion
+E000077,2024-03-30,Marketing,Finance,Lateral Move
+E000433,2024-07-29,People & Culture,Customer Support,Lateral Move
+E002350,2026-03-28,Technology,Finance,Lateral Move
+E001293,2025-02-20,Operations,People & Culture,Lateral Move
+E000158,2024-12-14,Operations,Technology,Lateral Move
+E001799,2025-04-01,Data & Analytics,Operations,Promotion
+E001406,2025-11-15,People & Culture,Customer Support,Lateral Move
+E002051,2026-03-13,Finance,Operations,Lateral Move
+E000136,2024-03-21,Sales,Finance,Role Change
+E002138,2024-11-08,Technology,Technology,Secondment
+E001929,2024-01-20,Customer Support,Data & Analytics,Lateral Move
+E001691,2024-11-28,Marketing,Marketing,Secondment
+E000868,2025-10-19,Marketing,Sales,Lateral Move
+E001950,2025-11-19,Data & Analytics,Technology,Lateral Move
+E000052,2026-02-07,Data & Analytics,Technology,Role Change
+E001901,2024-11-11,Customer Support,Sales,Promotion
+E000679,2024-06-15,Data & Analytics,Customer Support,Secondment
+E001504,2024-02-08,Customer Support,Sales,Secondment
+E000290,2026-04-15,Operations,Operations,Secondment
+E002248,2025-05-25,Technology,Marketing,Promotion
+E001421,2026-03-10,People & Culture,People & Culture,Lateral Move
+E001603,2024-03-01,Operations,Finance,Secondment
+E000533,2024-02-18,Sales,Sales,Promotion
+E000480,2025-06-13,Sales,People & Culture,Promotion
+E001404,2024-04-05,Operations,Sales,Lateral Move
+E001933,2024-09-16,Technology,Operations,Lateral Move
+E000292,2025-08-02,Sales,Marketing,Lateral Move
+E001722,2024-08-27,Data & Analytics,Customer Support,Promotion
+E001069,2026-03-27,Data & Analytics,Finance,Promotion
+E001024,2025-12-30,Finance,Data & Analytics,Promotion
+E002180,2024-11-15,People & Culture,Operations,Promotion
+E002228,2025-10-25,People & Culture,Customer Support,Lateral Move
+E000706,2025-04-13,Customer Support,Technology,Lateral Move
+E002035,2025-05-06,People & Culture,Technology,Lateral Move
+E000407,2024-10-19,Customer Support,Sales,Role Change
+E002100,2024-10-27,Finance,Operations,Promotion
+E002024,2025-05-16,Sales,Data & Analytics,Promotion
+E002409,2026-03-12,People & Culture,Technology,Secondment
+E000979,2024-05-28,People & Culture,Customer Support,Secondment
+E001746,2025-09-15,Operations,Operations,Promotion
+E001881,2025-03-07,Operations,People & Culture,Role Change
+E000343,2024-12-11,Finance,Technology,Promotion
+E001991,2024-10-07,Technology,Operations,Lateral Move
+E002477,2024-08-23,Operations,People & Culture,Promotion
+E000835,2024-10-27,Sales,Operations,Lateral Move
+E001453,2024-05-10,Marketing,Operations,Secondment
+E000300,2025-03-29,Finance,Sales,Role Change
+E001989,2025-12-23,People & Culture,People & Culture,Promotion
+E002294,2024-01-12,Customer Support,Sales,Promotion
+E000496,2025-03-03,Data & Analytics,People & Culture,Promotion
+E000813,2024-06-18,Marketing,Technology,Role Change
+E000930,2026-01-13,Data & Analytics,Marketing,Lateral Move
+E001058,2026-01-17,Customer Support,Sales,Promotion
+E001638,2024-10-25,Customer Support,Marketing,Secondment
+E002456,2024-12-17,Marketing,Customer Support,Lateral Move
+E000221,2024-10-20,Technology,Technology,Promotion
+E002487,2025-05-18,Operations,Technology,Secondment
+E001660,2024-08-03,Technology,Operations,Lateral Move
+E000528,2024-02-18,Sales,Operations,Lateral Move
+E001487,2025-02-23,Sales,Technology,Role Change
+E002376,2026-01-18,Operations,Data & Analytics,Lateral Move
+E001610,2024-11-25,Marketing,Technology,Lateral Move
+E000597,2026-01-07,Sales,Finance,Promotion
+E000085,2024-09-07,Sales,Sales,Promotion
+E002214,2026-03-28,People & Culture,People & Culture,Lateral Move
+E002056,2024-04-30,Marketing,Sales,Role Change
+E001962,2024-12-14,Sales,People & Culture,Lateral Move
+E001865,2024-03-03,Customer Support,Operations,Lateral Move
+E002327,2025-03-22,Customer Support,People & Culture,Lateral Move
+E000462,2025-02-05,Sales,Customer Support,Role Change
+E000110,2024-05-20,Data & Analytics,Data & Analytics,Lateral Move
+E001963,2025-04-16,People & Culture,Customer Support,Lateral Move
+E000355,2025-05-06,Data & Analytics,Customer Support,Promotion
+E000267,2025-07-07,Customer Support,Operations,Secondment
+E001546,2025-10-23,Sales,Data & Analytics,Lateral Move
+E000531,2025-06-24,Customer Support,Sales,Lateral Move
+E002447,2025-02-20,Technology,Data & Analytics,Lateral Move
+E000291,2024-12-16,Operations,Technology,Lateral Move
+E000606,2025-08-03,Operations,Sales,Role Change
+E001561,2026-02-09,People & Culture,Sales,Role Change
+E000417,2024-11-26,People & Culture,Customer Support,Promotion
+E000473,2024-02-10,Technology,Operations,Secondment
+E000932,2024-07-21,Finance,Finance,Promotion
+E002280,2025-03-03,Data & Analytics,Operations,Lateral Move
+E002420,2025-02-08,Finance,Marketing,Lateral Move

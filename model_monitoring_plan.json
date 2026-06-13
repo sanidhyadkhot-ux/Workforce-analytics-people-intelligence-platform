@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Model performance",
+    "Feature drift",
+    "Attrition rate drift",
+    "Fairness review",
+    "Human review completion"
+  ],
+  "ethics": "People analytics predictions should never be used as automatic employment decisions."
+}
